@@ -1,0 +1,6280 @@
+{
+  "artists": {
+    "51508c1f-8d07-4a00-9cf1-26c570fe7b78": {
+      "name": "Cypress Hill",
+      "albums": [
+        {
+          "id": "763b913e-e9b1-3a58-9725-291239e88d79",
+          "title": "Cypress Hill",
+          "year": 1991,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "fe860e74-7eb8-4bc3-8b8d-cbf621aed500",
+          "title": "Black Sunday",
+          "year": 1993,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "6cf6a587-3b35-4916-85a9-c947101803eb",
+          "title": "III: Temples of Boom",
+          "year": 1995,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "8ed04d5c-9dd5-30d0-a2fe-d7383389330a",
+          "title": "IV",
+          "year": 1998,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "ce540e4d-4cb5-345b-a9d3-ba91e56fa2d9",
+          "title": "Kingpin: Life of Crime",
+          "year": 1999,
+          "secondary_types": [
+            "Soundtrack"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "aa3b47aa-6a63-3e71-b02d-ee4c137b3f66",
+          "title": "Los grandes éxitos en español",
+          "year": 1999,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "6925249f-2a41-334a-ae73-645a411a64d7",
+          "title": "Live at the Fillmore",
+          "year": 2000,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "363a957f-9abb-4853-a7ed-420dcf47cbd3",
+          "title": "Cypress Hill / Black Sunday / Temples of Boom",
+          "year": 2000,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "7b6dd1a8-c0b6-3fe5-96d1-f2e7d9ac03c0",
+          "title": "Skull & Bones",
+          "year": 2000,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "8b528d15-8c9d-33aa-96ad-d6307fd09d16",
+          "title": "Live in Amsterdam",
+          "year": 2000,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "7451ecd6-a2f8-3b8e-8d78-36cef7c89959",
+          "title": "Stoned Raiders",
+          "year": 2001,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "cfc09597-eb02-3e2c-bd0b-b8a7c7b0633b",
+          "title": "Till Death Do Us Part",
+          "year": 2004,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "f8742e45-b835-399f-a646-122fe93174ac",
+          "title": "Greatest Hits From the Bong",
+          "year": 2005,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "fd82100f-fb74-4ded-bf90-b652831f5845",
+          "title": "Original Album Classics",
+          "year": 2008,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "0a4aab7c-1217-46e8-a75f-4bc77654d982",
+          "title": "Playlist: The Very Best of Cypress Hill",
+          "year": 2008,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "0161608c-a7b5-4968-ab98-88512cb88053",
+          "title": "Collections",
+          "year": 2008,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "856d1af4-71d2-4fa3-af57-f5ac5f16a31e",
+          "title": "Rise Up",
+          "year": 2010,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "805e1e94-2dd6-4cf6-b85a-e034f8c94281",
+          "title": "Rock Im Park 1999",
+          "year": 2010,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "b8bf7259-96fc-4c8b-83c6-fdf13c7f19a3",
+          "title": "The Uprising",
+          "year": 2010,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "0c0b5585-0e9e-471a-9052-a653561a9a5e",
+          "title": "Strictly Hip Hop: The Best of Cypress Hill",
+          "year": 2010,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "43f6774c-a7a0-4c51-bf8c-b9fe65f384d9",
+          "title": "Leakers of the Funk",
+          "year": 2010,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "bb1db387-dba2-49f9-93e2-fff3650ea7ab",
+          "title": "The Essential Cypress Hill",
+          "year": 2014,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "c4228197-07bb-4e2e-b4f2-29a784fff3d7",
+          "title": "Elephants on Acid",
+          "year": 2018,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "655f8789-028e-4d95-86b1-c5ca2ea1585c",
+          "title": "Insane in the Brain: The Best of Cypress Hill",
+          "year": 2020,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "3b87acc5-04fb-47d1-96e2-190f48f51d5f",
+          "title": "Back in Black",
+          "year": 2022,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "5c817e2c-c35c-4789-9592-f54710102a9b",
+          "title": "Source Of The Matter (Live 1994)",
+          "year": 2023,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "13b96dd8-b467-4278-a518-c8ba12710d54",
+          "title": "Black Sunday Live at the Royal Albert Hall",
+          "year": 2025,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "7505c174-4e60-4462-be15-37280faa0677",
+          "title": "Dios Bendiga",
+          "year": 2026,
+          "secondary_types": [],
+          "on_vinyl": false
+        }
+      ]
+    },
+    "012151a8-0f9a-44c9-997f-ebd68b5389f9": {
+      "name": "Imagine Dragons",
+      "albums": [
+        {
+          "id": "caef5f01-8568-4573-8458-c9e99ff7c734",
+          "title": "Night Visions",
+          "year": 2012,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "266a2e55-faee-4c78-a481-13bd3f30c0b5",
+          "title": "Night Visions Live",
+          "year": 2014,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "a186ae54-41a1-4b46-861c-c0d80c154556",
+          "title": "Smoke + Mirrors",
+          "year": 2015,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "768a1cf4-84ae-4df5-ab4a-78cc9bfa30c8",
+          "title": "Smoke + Mirrors Live",
+          "year": 2015,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "8341c952-694d-4866-870e-df48c9e10f17",
+          "title": "Evolve",
+          "year": 2017,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "f4cc2030-5fc4-4a84-90e2-9654c2c3d7ba",
+          "title": "Imagine Dragons",
+          "year": 2017,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "042160ca-6094-42b4-8399-9e0141fa9515",
+          "title": "Origins",
+          "year": 2018,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "d9602a8a-71b1-47e1-86e4-3295535d1b55",
+          "title": "Hitlist: The Greatest of Imagine Dragons",
+          "year": 2018,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "53f1cb47-4b91-40a3-980b-a8dbfcbde61a",
+          "title": "Deep Cuts",
+          "year": 2020,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "9ce73eb5-8929-4934-9cb9-6d386c92762e",
+          "title": "Mercury – Act 1",
+          "year": 2021,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "df3f76e4-dbfb-40d8-aac5-f8bff8d58b29",
+          "title": "Mercury – Acts 1 & 2",
+          "year": 2022,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "db697b53-8cf3-4584-a7b5-328496c36d74",
+          "title": "Mercury – Act 2",
+          "year": 2022,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "19a92e90-3bc8-4d11-89ad-f7b43ffbb7cb",
+          "title": "Studio Album Collection",
+          "year": 2023,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "bc56f4c1-1724-4fa7-873c-dc088323a502",
+          "title": "Imagine Dragons live in Vegas",
+          "year": 2023,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "aa61c278-bbe2-4e97-90e7-9b227e0b49d3",
+          "title": "LOOM",
+          "year": 2024,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "6441e6d9-166c-45d0-a250-da22364ada29",
+          "title": "Reflections (from the Vault of Smoke + Mirrors)",
+          "year": 2025,
+          "secondary_types": [
+            "Demo"
+          ],
+          "on_vinyl": false
+        }
+      ]
+    },
+    "83d91898-7763-47d7-b03b-b92132375c47": {
+      "name": "Pink Floyd",
+      "albums": [
+        {
+          "id": "6792b6d1-4e65-3c3c-9d20-d08aa1dcfc60",
+          "title": "The Piper at the Gates of Dawn",
+          "year": 1967,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "8a9caa40-b7c6-33eb-a13c-6c15f09b1c44",
+          "title": "A Saucerful of Secrets",
+          "year": 1968,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "b7aa61ae-3572-32c0-8b93-6af78ea83760",
+          "title": "Ummagumma",
+          "year": 1969,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "43d42d00-46fb-3d9c-9612-03d30fb20307",
+          "title": "More",
+          "year": 1969,
+          "secondary_types": [
+            "Soundtrack"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "e2f503d7-5488-3fe1-b3ac-f236d9f1b44c",
+          "title": "Atom Heart Mother",
+          "year": 1970,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "7dcccc57-b07e-4857-8b9c-96d612fe3bc5",
+          "title": "The Best of The Pink Floyd",
+          "year": 1970,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "4e98c9b4-92f6-3049-b9da-a1088b623672",
+          "title": "Meddle",
+          "year": 1971,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "83593465-37cc-3d6f-a3d2-61c81e3c2be6",
+          "title": "Relics",
+          "year": 1971,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "a63515b9-d673-4d93-984c-d959a62f8f23",
+          "title": "Progressive Story",
+          "year": 1971,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "a6f0826e-9b27-3d75-b30c-e5d33235777a",
+          "title": "Obscured by Clouds",
+          "year": 1972,
+          "secondary_types": [
+            "Soundtrack"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "f5093c06-23e3-404f-aeaa-40f72885ee3a",
+          "title": "The Dark Side of the Moon",
+          "year": 1973,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "1a1387bd-ae1f-3024-8618-eeb2249f5538",
+          "title": "A Nice Pair",
+          "year": 1973,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "1a272023-10d3-38ee-bab3-317b55fcc21d",
+          "title": "Wish You Were Here",
+          "year": 1975,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "20c77fb4-1c9f-33c8-9d7e-c4977f11e847",
+          "title": "Animals",
+          "year": 1977,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "f2026101-945b-3d05-9ef4-aa718fc3feef",
+          "title": "The Wall",
+          "year": 1979,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "0f9c71c8-4309-4044-8792-ffa7e9a37206",
+          "title": "The Pink Floyd Collection",
+          "year": 1980,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "70300163-5e9c-32b9-b49f-bfb25e5aebee",
+          "title": "A Collection of Great Dance Songs",
+          "year": 1981,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "06bc66bb-b9f1-3748-98a9-2acc878a940a",
+          "title": "Works",
+          "year": 1983,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "e8b7e7a3-ef56-34a5-bedf-085783c9a076",
+          "title": "The Final Cut",
+          "year": 1983,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "dc639f7a-4391-4467-92d5-080dc3630796",
+          "title": "In Concert-307",
+          "year": 1983,
+          "secondary_types": [
+            "Compilation",
+            "Live"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "d466f14b-25f3-4e60-85f6-0e97165780a0",
+          "title": "Hits",
+          "year": 1983,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "4940b8aa-898b-3e60-9992-94e073bab6f6",
+          "title": "A Momentary Lapse of Reason",
+          "year": 1987,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "ceaa4266-d21d-3b69-bfae-7b60656f3a97",
+          "title": "Delicate Sound of Thunder",
+          "year": 1988,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "2e4fb3a5-3e47-3e2a-bdd4-888944793e7c",
+          "title": "The Dark Side of the Moon Live 1974",
+          "year": 1989,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "c95a5005-4092-39a8-b7d3-354657d3f85c",
+          "title": "Live at Pompeii",
+          "year": 1990,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "21060422-728b-3692-8fa9-50281580f193",
+          "title": "Shine On",
+          "year": 1992,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "f350fcf6-59d3-305f-bcaa-a6612946e8b9",
+          "title": "1975-04-26: LA Sports Arena, Los Angeles, CA, USA",
+          "year": 1993,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "90878b63-f639-3c8b-aefb-190bdf3d1790",
+          "title": "The Division Bell",
+          "year": 1994,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "80b8b365-7e51-3be2-886f-b4d15016078d",
+          "title": "p·u·l·s·e",
+          "year": 1995,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "59788bfd-d9f4-4d17-81a6-72e2e6b25818",
+          "title": "Wish You Were Here & The Final Cut",
+          "year": 1995,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "4a577994-95db-392a-8e95-bcb817669b1d",
+          "title": "Is There Anybody out There? The Wall Live: 1980–1981",
+          "year": 2000,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "89349f02-09cd-3a27-b972-7d7729d6dee7",
+          "title": "Echoes: The Best of Pink Floyd",
+          "year": 2001,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "6a8f38c0-aad9-3615-bb6b-aa311f7c1cd3",
+          "title": "Live at Knebworth 1990",
+          "year": 2003,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "f618090e-dff4-39d7-8c63-94359e596d7f",
+          "title": "Oh by the Way",
+          "year": 2007,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "9c81fe7a-8377-447c-9275-1394a8548805",
+          "title": "Discovery",
+          "year": 2011,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "df62e59f-048f-43dc-8844-5ee6b1c57645",
+          "title": "A Foot in the Door: The Best of Pink Floyd",
+          "year": 2011,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "aec8c2eb-0639-436f-99db-9974781f241c",
+          "title": "Wish You Were Here",
+          "year": 2013,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "38b4c840-16ce-40fa-b7c0-a354b7c87178",
+          "title": "The Endless River",
+          "year": 2014,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "27448ba7-839b-4a07-bc73-3c20a3c1856a",
+          "title": "The Early Years: 1965–1972",
+          "year": 2016,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "117316d4-6199-434c-9b72-41021d520022",
+          "title": "The Early Years: 1967–1972: Cre/ation",
+          "year": 2016,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "797a5928-8fda-41b9-b9ac-43ce69176328",
+          "title": "A Foot in the Door / The Best of Pink Floyd",
+          "year": 2016,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "22453273-b35c-4807-bb63-098028d62a03",
+          "title": "The Early Years: 1965–1967: Cambridge St/ation",
+          "year": 2017,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "db7c03ab-b255-4d0e-b17c-31d320d06236",
+          "title": "The Early Years: 1971: Reverber/ation",
+          "year": 2017,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "84ab5d14-4ad9-4505-93da-d92dcec61eb3",
+          "title": "The Early Years: 1972: Obfusc/ation",
+          "year": 2017,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "68a349cd-bb42-4d87-8cad-70fefeec3667",
+          "title": "The Early Years: 1968: Germin/ation",
+          "year": 2017,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "1ffa516b-96be-44d7-96be-e0b6ac475a08",
+          "title": "The Early Years: 1970: Devi/ation",
+          "year": 2017,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "426f27bc-5d51-43f6-90b4-dab9ed609fdf",
+          "title": "The Early Years: 1969: Dramatis/ation",
+          "year": 2017,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "dbb6a9dc-45d7-401f-8ff3-00494c7c6f7d",
+          "title": "The Later Years: 1987–2019",
+          "year": 2019,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "9834ca6a-0476-4afe-9228-8bb31098d8c2",
+          "title": "The Later Years: 1987–2019",
+          "year": 2019,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "1729ed75-6d4e-4311-ad7f-f4be2b53aafe",
+          "title": "BBC Radio Broadcasts London 1969",
+          "year": 2021,
+          "secondary_types": [
+            "Compilation",
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "fa9ae658-66bd-4a65-b4b1-d51b42ae7645",
+          "title": "Live at Olympiahalle, Munich, Germany, 12 Oct 1973",
+          "year": 2023,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "d070cff2-2ec5-416b-9026-38560237f4aa",
+          "title": "8‐Tracks",
+          "year": 2026,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "e88cdb2b-f483-4b63-adab-2d3a60a4e4d4",
+          "title": "Live From the Memorial Coliseum, Portland, OR (May 12, 1977)",
+          "year": 2026,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        }
+      ]
+    },
+    "67930b3e-e00b-469f-8c74-fd69f20522ec": {
+      "name": "Sade",
+      "albums": [
+        {
+          "id": "af2a0c41-e612-3232-949d-bdca340c407c",
+          "title": "Diamond Life",
+          "year": 1984,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "d49bd610-a10e-3f14-8bd0-0121f7f20a4d",
+          "title": "Promise",
+          "year": 1985,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "ea64beae-333e-37fd-84c4-26a5d6dab17d",
+          "title": "Stronger Than Pride",
+          "year": 1988,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "e4a67add-6aab-390c-bb82-53939fb9cd0a",
+          "title": "Love Deluxe",
+          "year": 1992,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "bd2d0080-c80a-3089-b1ab-1ed80feccc51",
+          "title": "The Best of Sade",
+          "year": 1994,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "36cc65a9-4d36-308c-b40c-b6d1b227a4f4",
+          "title": "Best for Love",
+          "year": 1999,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "c330a6e7-4a8d-4635-9e91-0a3c336941d0",
+          "title": "Life Promise Pride Love",
+          "year": 2000,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "d4ec7e03-61fa-3aec-8f3c-fbcda6d3c552",
+          "title": "Lovers Rock",
+          "year": 2000,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "86300b1e-deaf-37c8-b799-cc35e01ca183",
+          "title": "Lovers Live",
+          "year": 2000,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "e77d2335-69cd-495e-afac-efca8d5e24a8",
+          "title": "Grand Collection",
+          "year": 2001,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "a6ab45f9-254a-4537-b015-ecb90225ac96",
+          "title": "Downtempo Mixes 3",
+          "year": 2003,
+          "secondary_types": [
+            "Remix"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "b52fb919-cb94-4053-87c4-39d7dde47819",
+          "title": "Diamond Life / Promise",
+          "year": 2005,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "cae97363-d79e-4529-b6a8-11a56742ed14",
+          "title": "Soldier of Love",
+          "year": 2010,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "1fd557e5-433d-4f3b-af09-190786c3a410",
+          "title": "The Ultimate Collection",
+          "year": 2011,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "9152348a-8e83-441f-b9f3-c00ef7ba4ac1",
+          "title": "The Remix Collection",
+          "year": 2011,
+          "secondary_types": [
+            "Remix"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "23db9a33-865b-4f36-a3cf-cd237212ecaf",
+          "title": "Bring Me Home: Live 2011",
+          "year": 2012,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "a864b006-e840-4a61-b5f6-e058a31cda78",
+          "title": "This Far",
+          "year": 2020,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": true
+        }
+      ]
+    },
+    "860b2707-6153-4e3a-aa57-74d2b42c55b5": {
+      "name": "Justice",
+      "albums": [
+        {
+          "id": "867d4882-4e8e-3acd-8134-66f19bcca915",
+          "title": "✝",
+          "year": 2007,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "1550abc1-f067-4d42-bbc8-f38b6bbaea0f",
+          "title": "Justice XMAS Mix",
+          "year": 2007,
+          "secondary_types": [
+            "Compilation",
+            "DJ-mix"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "2fedcb2d-c224-3a34-b9bc-d8f8e9bea4c4",
+          "title": "A Cross the Universe",
+          "year": 2008,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "c3f7093d-5a86-45ed-afa6-2413538074c2",
+          "title": "Audio, Video, Disco.",
+          "year": 2011,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "c630ff1b-6b29-4138-b4e1-26872e0d45b7",
+          "title": "Access All Arenas",
+          "year": 2013,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "e295b8f2-a86c-49fb-8668-aaba1c9f9e4a",
+          "title": "Woman",
+          "year": 2016,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "61c807dc-495e-4cd3-9f74-0af132012637",
+          "title": "Woman Worldwide",
+          "year": 2018,
+          "secondary_types": [
+            "Live",
+            "Remix"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "a96db993-0522-4190-b6e7-d7cff0c7c6ea",
+          "title": "IRIS: A Space Opera by Justice",
+          "year": 2020,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "08110ae5-16bc-4baf-900c-9ce04c9a9e40",
+          "title": "Hyperdrama",
+          "year": 2024,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "75d55a17-e338-4c48-9f81-e4233fb59a15",
+          "title": "Grand Theft Auto VI: Original Score",
+          "year": 2026,
+          "secondary_types": [
+            "Soundtrack"
+          ],
+          "on_vinyl": true
+        }
+      ]
+    },
+    "cacbe57b-02d0-4d21-be86-c8a3a5ea6e1e": {
+      "name": "Michael McDonald",
+      "albums": [
+        {
+          "id": "812a45c6-ab55-3a02-8917-8fa00fb9f0d3",
+          "title": "If That's What It Takes",
+          "year": 1982,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "910f9f85-fdb6-42ce-8704-ea841bb861cd",
+          "title": "That Was Then, the Early Recordings of Michael McDonald",
+          "year": 1982,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "05a8382f-d5d5-30da-9f9b-a3120a41f7b7",
+          "title": "No Lookin’ Back",
+          "year": 1985,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "f28f464f-123c-389d-bb84-d939380a60ea",
+          "title": "Sweet Freedom",
+          "year": 1986,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "2443d771-aff7-3e01-b9a1-17430d4f816e",
+          "title": "Take It to Heart",
+          "year": 1990,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "02248420-e5a9-3c1a-bf9f-615c909c3eae",
+          "title": "Blink of an Eye",
+          "year": 1993,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "9ff92cd5-b85c-3aad-9381-0209332de157",
+          "title": "Blue Obsession",
+          "year": 1997,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "bf666974-8f20-3cf2-9d80-af5492c49583",
+          "title": "The Voice of Michael McDonald",
+          "year": 2000,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "7081f28d-83f6-4e3d-b0d1-8fe385015104",
+          "title": "A Gathering of Friends",
+          "year": 2001,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "884d516a-6f7c-3eaf-8168-8d1e4d8e0712",
+          "title": "In the Spirit: A Christmas Album",
+          "year": 2001,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "33789ac5-3ce7-3f10-a8ca-0b8379f9710a",
+          "title": "The Very Best of Michael McDonald",
+          "year": 2001,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "92b59254-00b1-3e12-8307-c8ec77e2d77f",
+          "title": "Motown",
+          "year": 2003,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "8eb57b72-e182-33b7-b35e-22fdbf7c2a48",
+          "title": "Motown Two",
+          "year": 2004,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "26aeced6-2468-452c-92fa-300160d8ece8",
+          "title": "The Best of Michael McDonald: The Christmas Collection",
+          "year": 2004,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "98bb1fc8-aea2-4956-bba2-39493aed0c04",
+          "title": "The Ultimate Collection",
+          "year": 2005,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "56954c3c-a47c-3011-a1e3-a4f6aa76a7d6",
+          "title": "Through the Many Winters: A Christmas Album",
+          "year": 2005,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "9bf8141f-f225-30a6-83d2-8e83ade13fb6",
+          "title": "Soul Speak",
+          "year": 2008,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "343abcfe-4881-42ad-99bf-89d2f3bc7195",
+          "title": "This Christmas",
+          "year": 2009,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "9ed65d0a-bc66-4da7-9f5c-166822303d2a",
+          "title": "Live At Lincoln Center - The Dukes Of September",
+          "year": 2014,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "4794feb7-7e52-3213-8b5e-80bd1b695bcb",
+          "title": "Cuts",
+          "year": 2016,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "dd71a696-b6a5-4b2b-87af-eb67cd59c012",
+          "title": "Wide Open",
+          "year": 2017,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "b1ed5bb9-8c28-4c07-856d-3500ee6d4886",
+          "title": "Live on Soundstage",
+          "year": 2017,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "2eef2685-e496-43a0-8944-dbc154d7a22c",
+          "title": "Season of Peace: The Christmas Collection",
+          "year": 2018,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        }
+      ]
+    },
+    "757ed661-fbad-4e45-b1cd-a6b09f06f54a": {
+      "name": "Yung Lean",
+      "albums": [
+        {
+          "id": "7ec3c482-898a-4f4d-88fd-f14ddd96a362",
+          "title": "Unknown Death 2002",
+          "year": 2013,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "7109db5e-542c-48f5-8fe1-d68feae236e0",
+          "title": "Unknown Memory",
+          "year": 2014,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "84595dc8-f297-49f7-bd57-f64a870dfb7c",
+          "title": "Warlord",
+          "year": 2016,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "59a0b416-b47c-40da-af0c-b5ec96da5580",
+          "title": "Frost God",
+          "year": 2016,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "1e530a00-eb5a-464c-b56c-559feaa553f9",
+          "title": "Stranger",
+          "year": 2017,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "93a4b2d0-15ec-43e3-90be-3c44f8b510ff",
+          "title": "Poison Ivy",
+          "year": 2018,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "803ce490-39a3-475c-8151-1b1478b281f7",
+          "title": "Starz",
+          "year": 2020,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "60a58fe9-edac-423a-a63e-c83dac1f3d68",
+          "title": "Stardust",
+          "year": 2022,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "fb062722-6c78-404f-8001-418bf68e60fe",
+          "title": "Psykos",
+          "year": 2024,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "6a242e6a-8385-4a61-bd0f-6a7388832d9d",
+          "title": "Jonatan",
+          "year": 2025,
+          "secondary_types": [],
+          "on_vinyl": false
+        }
+      ]
+    },
+    "48262e82-db9f-4a92-b650-dfef979b73ec": {
+      "name": "Future",
+      "albums": [
+        {
+          "id": "cb84f4e0-8482-4fac-9280-c58f36f4491c",
+          "title": "Kno Mercy",
+          "year": 2010,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "a4319405-6ffd-4f37-bb1b-7d87dd09003c",
+          "title": "1000",
+          "year": 2010,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "bbd50b67-b1bd-47b8-9a4c-ad84fca62a7e",
+          "title": "Streetz Calling",
+          "year": 2011,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "13c93988-e327-481f-bba0-af134201020f",
+          "title": "FDU & Free Bandz",
+          "year": 2011,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "a44641ec-bfd6-45c2-ab2e-cc98c4107f73",
+          "title": "Dirty Sprite",
+          "year": 2011,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "6be82a22-a9b2-4c04-8dcd-da45db560515",
+          "title": "True Story",
+          "year": 2011,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "304a3ef4-1993-4613-b81e-e23d9cebe0ce",
+          "title": "FDU & Free Bandz: Reloaded",
+          "year": 2011,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "5dde348f-b9f0-461d-aa72-2a7582bc0218",
+          "title": "Free Bricks",
+          "year": 2011,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "8ec38ab1-27a9-481d-a55b-2684c5ef8352",
+          "title": "Pluto",
+          "year": 2012,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "bc4d0974-32ea-46b5-80e3-d59ca8b330ff",
+          "title": "Astronaut Status",
+          "year": 2012,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "0d89806f-5796-4712-8d27-d1cca726fd8e",
+          "title": "The Hood Classics 2",
+          "year": 2012,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "84eae485-361d-480d-91ce-20109c0d5507",
+          "title": "Welcome 2 Mollyworld (Hosted by Future)",
+          "year": 2012,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "578808db-949d-40df-931e-a7cc0abb6b3f",
+          "title": "F.B.G.: The Movie",
+          "year": 2013,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "c9a29467-5807-48a9-9130-c01234b26084",
+          "title": "Black Woodstock: The Soundtrack",
+          "year": 2013,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "89e68d69-847c-434b-8d43-6db37fbe6fd0",
+          "title": "No Sleep",
+          "year": 2013,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "d77bd979-210f-45e3-b83b-3523c21ebedd",
+          "title": "Notice Me",
+          "year": 2013,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "5a9a35c5-3d0c-4c13-b015-1683f4675a3d",
+          "title": "Future",
+          "year": 2013,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "8b524f20-dde0-42ba-bfaf-8297aa0a70d7",
+          "title": "Run Ya Bands",
+          "year": 2013,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "e49e28c6-e228-4c35-808c-bd977b268def",
+          "title": "Honest",
+          "year": 2014,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "cea00e8a-ed12-4baf-b3c6-2e60225b07c9",
+          "title": "Monster",
+          "year": 2014,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "d898c130-bb49-415a-976b-b80fbf43fb5b",
+          "title": "Free Doe Boy",
+          "year": 2014,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "9ac43ae5-c0de-42f6-8365-b68de4966833",
+          "title": "DS2",
+          "year": 2015,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "a2e3ca75-1e07-457b-973a-069e8d9c6c56",
+          "title": "What a Time to Be Alive",
+          "year": 2015,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "ccaf2862-59ca-4170-aa07-9c929569aa65",
+          "title": "56 Nights",
+          "year": 2015,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "c61031a8-5cdc-476c-b20f-d061439965d4",
+          "title": "Beast Mode",
+          "year": 2015,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "9bc08719-f131-4df4-9efa-93e0e9b9fc90",
+          "title": "Atlanta In Me",
+          "year": 2015,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "62ffd2e4-6dec-4154-86d7-2356a4f5fc26",
+          "title": "Project E.T.: Esco Terrestrial",
+          "year": 2016,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "ab734858-6d73-45cf-bb6e-f7afbe0a7c8e",
+          "title": "Purple Reign",
+          "year": 2016,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "82dad51c-9403-416f-9e2f-88482a5114b9",
+          "title": "EVOL",
+          "year": 2016,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "448b222c-62e9-4914-b17d-dde87c4bc674",
+          "title": "SUPER SLIMEY",
+          "year": 2017,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "98c84b94-3445-4dcc-ad01-9e5e3e1271e2",
+          "title": "FUTURE",
+          "year": 2017,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "ecd7a38f-4ffc-4489-903b-955fdd6dec0f",
+          "title": "HNDRXX",
+          "year": 2017,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "6606098a-c9ec-4977-adbd-51cbde69bfdc",
+          "title": "Superfly: Original Motion Picture Soundtrack",
+          "year": 2018,
+          "secondary_types": [
+            "Soundtrack"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "6d243760-f8e5-4f7f-a0b4-76d1fc9d1266",
+          "title": "BEASTMODE 2",
+          "year": 2018,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "a8677ad1-9667-4370-bd4d-96b6889d8ed3",
+          "title": "The Wizrd",
+          "year": 2019,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "06fe5095-875d-4638-b2d8-393e5b00fec7",
+          "title": "High Off Life",
+          "year": 2020,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "e9d946c0-2c1f-4de8-aa21-e9811f3d81c5",
+          "title": "Pluto × Baby Pluto",
+          "year": 2020,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "503bb581-ecf1-4794-9746-aa896c3a89e3",
+          "title": "I NEVER LIKED YOU",
+          "year": 2022,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "3a3eab5b-7b43-44e4-b716-abbca517a72d",
+          "title": "MIXTAPE PLUTO",
+          "year": 2024,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "566b49e2-5642-4361-9e10-90456afa935a",
+          "title": "WE DON’T TRUST YOU",
+          "year": 2024,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "b2f230aa-5826-4e04-baaf-5a1ab8bcc999",
+          "title": "WE STILL DON’T TRUST YOU",
+          "year": 2024,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "b0c04158-9592-4946-bdcf-9cfe4a41da8c",
+          "title": "The Real Me",
+          "year": 2026,
+          "secondary_types": [],
+          "on_vinyl": false
+        }
+      ]
+    },
+    "59db3d82-86ea-451f-881f-dffc8ec387c9": {
+      "name": "Metro Boomin",
+      "albums": [
+        {
+          "id": "493bc6f5-b06c-428a-812b-90588be1b834",
+          "title": "19 & Boomin",
+          "year": 2014,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "9eaf76c2-5d44-4021-9b18-630f44ae3338",
+          "title": "Double or Nothing",
+          "year": 2017,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "47161c8a-cf5f-4cda-9ce0-ac5e1a54fb6c",
+          "title": "Without Warning",
+          "year": 2017,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "756f2c93-4f27-47ed-a777-0004df051a1b",
+          "title": "Perfect Timing",
+          "year": 2017,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "4e9a52ee-f18d-4de0-845d-9b77dd33a758",
+          "title": "NOT ALL HEROES WEAR CAPES",
+          "year": 2018,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "1bbe14c5-a321-40bf-853c-f00063d78881",
+          "title": "SAVAGE MODE II",
+          "year": 2020,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "34b796b2-5c30-40a5-b957-80ef996c9128",
+          "title": "HEROES & VILLAINS",
+          "year": 2022,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "de08b495-9dd1-40bd-b866-3006b88715a8",
+          "title": "METRO BOOMIN PRESENTS SPIDER‐MAN: ACROSS THE SPIDER‐VERSE: SOUNDTRACK FROM AND INSPIRED BY THE MOTION PICTURE",
+          "year": 2023,
+          "secondary_types": [
+            "Soundtrack"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "566b49e2-5642-4361-9e10-90456afa935a",
+          "title": "WE DON’T TRUST YOU",
+          "year": 2024,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "b2f230aa-5826-4e04-baaf-5a1ab8bcc999",
+          "title": "WE STILL DON’T TRUST YOU",
+          "year": 2024,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "7a7f2a20-4ea6-4ba2-b363-a4ed56976f0a",
+          "title": "Metro Boomin Presents: A Futuristic Summa (Hosted by DJ Spinz)",
+          "year": 2025,
+          "secondary_types": [],
+          "on_vinyl": false
+        }
+      ]
+    },
+    "2baf3276-ed6a-4349-8d2e-f4601e7b2167": {
+      "name": "Playboi Carti",
+      "albums": [
+        {
+          "id": "92405a12-accd-4517-9a28-1fbfc57609e0",
+          "title": "Young Mi$fit",
+          "year": 2012,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "8821f75c-6469-4aec-a357-c48e872fd83a",
+          "title": "Playboi Carti",
+          "year": 2017,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "f7479a73-66a7-41be-9f77-9e70828a5809",
+          "title": "Die Lit",
+          "year": 2018,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "2c5de955-68c8-426b-bcc4-31f71d192e18",
+          "title": "Whole Lotta Red",
+          "year": 2020,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "fa4bbf26-8f97-48d6-add2-4e7c028d39af",
+          "title": "MUSIC",
+          "year": 2025,
+          "secondary_types": [],
+          "on_vinyl": true
+        }
+      ]
+    },
+    "e4a51f17-a57b-47b1-b37b-f552d0f8e9e6": {
+      "name": "Travis Scott",
+      "albums": [
+        {
+          "id": "abf3ff48-4faf-45a7-b12a-90ac6eb2ba1a",
+          "title": "Owl Pharaoh",
+          "year": 2013,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "32c36e98-ec57-498c-b89f-21d05d071817",
+          "title": "Days Before Rodeo",
+          "year": 2014,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "e6c9fd37-0211-48a2-8927-d7ef284218c4",
+          "title": "Rodeo",
+          "year": 2015,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "2d87c53b-5e6b-40c6-9c37-d7fe7bec08bd",
+          "title": "Birds in the Trap Sing McKnight",
+          "year": 2016,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "c0704c7d-dc5b-43cd-b372-8056a3bf7bb2",
+          "title": "ASTROWORLD",
+          "year": 2018,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "eac07d92-86b1-4fa7-906d-ec3177f8ebc2",
+          "title": "UTOPIA",
+          "year": 2023,
+          "secondary_types": [],
+          "on_vinyl": true
+        }
+      ]
+    },
+    "ce106ca8-401d-4860-ace3-dbc3a204bb86": {
+      "name": "CA7RIEL & Paco Amoroso",
+      "albums": []
+    },
+    "7441014f-f8f5-494f-81db-ff166fbc078d": {
+      "name": "PinkPantheress",
+      "albums": [
+        {
+          "id": "a09cac39-38c3-4973-8302-7f8210dcbcc7",
+          "title": "to hell with it",
+          "year": 2021,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "6cb064e2-b876-4b3c-bf68-93326a03b83d",
+          "title": "to hell with it (remixes)",
+          "year": 2022,
+          "secondary_types": [
+            "Remix"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "1cab2797-0d4d-4d07-9320-85b87650dfff",
+          "title": "Heaven knows (remixes)",
+          "year": 2023,
+          "secondary_types": [
+            "Remix"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "ee2d901b-5a23-4d45-82ce-4e245a5a3ac1",
+          "title": "Heaven knows",
+          "year": 2023,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "746c577a-4bdc-4a00-bc95-c5da3546e786",
+          "title": "Fancy Some More?",
+          "year": 2025,
+          "secondary_types": [
+            "Remix"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "bf89cc4c-ab8b-4283-8b6a-948a40d342cb",
+          "title": "Fancy That",
+          "year": 2025,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": true
+        }
+      ]
+    },
+    "bca46a0c-25c9-42ca-98c2-e64c8a5e337e": {
+      "name": "Fred again..",
+      "albums": [
+        {
+          "id": "48498068-6cab-43fd-93d2-f657d729bc41",
+          "title": "GANG",
+          "year": 2020,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "f55cf7f5-d4b9-4621-a797-52ad168a9252",
+          "title": "Actual Life (April 14 - December 17 2020)",
+          "year": 2021,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "5a905064-5faf-4fa6-b1e6-ca6dac651192",
+          "title": "Mixmag: The Cover Mix",
+          "year": 2021,
+          "secondary_types": [
+            "Compilation",
+            "DJ-mix"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "45ea3afe-4f89-4958-bf67-14926d10e7bb",
+          "title": "Actual Life 2 (February 2 - October 15 2021)",
+          "year": 2021,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "fd4a7d8c-1bf1-4906-a46c-1ef2e64b6eaf",
+          "title": "Actual Life 3 (January 1 - September 9 2022)",
+          "year": 2022,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "0d223bf8-1096-4cc5-adb5-df6123f676d1",
+          "title": "USB",
+          "year": 2022,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "da77b248-4a61-48a2-9144-136d5d8aca55",
+          "title": "Secret Life",
+          "year": 2023,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "48282ba2-a382-45ff-81bf-670565dd65de",
+          "title": "ten days",
+          "year": 2024,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "921decd5-873a-459f-ad11-d290ad78b49f",
+          "title": "USB002",
+          "year": 2025,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "f645fac0-9062-40fe-82c7-f48255985a86",
+          "title": "2024-06-11: Los Angeles Memorial Coliseum, Los Angeles, CA, USA",
+          "year": 2025,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "107dd48a-3ffa-4ca5-bf41-b7b25aff5d6d",
+          "title": "Live from Lyon, France, Oct 24, 2025",
+          "year": 2025,
+          "secondary_types": [
+            "Live",
+            "DJ-mix"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "8107bafb-f933-4780-b1e2-63b458e1f6bc",
+          "title": "Apple Music Live: Fred again..",
+          "year": 2025,
+          "secondary_types": [
+            "Live",
+            "DJ-mix"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "4d106427-15d8-4c05-a4db-dc848b5d4a60",
+          "title": "Live from Toronto, Canada, Nov 14, 2025",
+          "year": 2025,
+          "secondary_types": [
+            "Live",
+            "DJ-mix"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "0c0820d2-a614-4e05-8952-4742978e1ac8",
+          "title": "9 months & 50 hours",
+          "year": 2026,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "5a2c0a3b-1f73-45ea-92dd-ff31935d7663",
+          "title": "Alexandra Palace, London, Feb 27, 2026",
+          "year": 2026,
+          "secondary_types": [
+            "Live",
+            "DJ-mix"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "5d157da8-d165-44bb-ac45-7333d1588200",
+          "title": "USB002 REMIXES",
+          "year": 2026,
+          "secondary_types": [
+            "Remix"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "525f33b8-bbf0-4eb0-bd5c-bdf5e94e7bef",
+          "title": "USB002 (Live at Alexandra Palace)",
+          "year": 2026,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        }
+      ]
+    },
+    "f174152d-da33-46bd-8cb4-c8d24b834bf7": {
+      "name": "Étienne de Crécy",
+      "albums": [
+        {
+          "id": "f871a7a3-491f-3fb1-a8c0-51cfbd22def3",
+          "title": "Super Discount",
+          "year": 1997,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "e01e0c7a-fb5d-3331-b6bd-0ffd25cc4ced",
+          "title": "Tempovision",
+          "year": 2000,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "d0582a94-2521-3f9c-98b4-17595cd4d968",
+          "title": "Tempovision Remixes",
+          "year": 2002,
+          "secondary_types": [
+            "Remix"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "ce4bb332-5580-3362-a9d6-c538fd8c1e75",
+          "title": "Super Discount 2",
+          "year": 2004,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "94428c36-f889-4ddf-bbc0-1467e72c8ad6",
+          "title": "House Party",
+          "year": 2005,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "471aea02-a8d5-3c63-9966-93bf01991938",
+          "title": "Live on Neptune",
+          "year": 2007,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "14c719b2-c4e7-41dd-936d-648003a96ad0",
+          "title": "Beats’n’Cubes, Volume 1",
+          "year": 2011,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "1f7bb1f1-fdba-4b59-bf6a-47b52465a6fd",
+          "title": "My Contribution to the Global Warming",
+          "year": 2012,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "5843e5a6-6925-4866-aed5-2b8afa38cd72",
+          "title": "Essentials (Best of)",
+          "year": 2012,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "0221d8f9-480f-4571-b1c0-1085b4185d41",
+          "title": "Super Discount 3",
+          "year": 2015,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "333d27e1-7450-438a-a177-31606a701c1a",
+          "title": "Super Discount 3 (Remixes)",
+          "year": 2015,
+          "secondary_types": [
+            "Remix"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "8d24f7b3-3efa-4f71-b1c6-9984584322ed",
+          "title": "B.E.D",
+          "year": 2018,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "57844ebf-5616-4c5c-9fe0-829cf7593478",
+          "title": "Space Echo",
+          "year": 2019,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "b518a8b2-ea64-4338-8995-2dfba80bfa3b",
+          "title": "Beats 'N' Cubes",
+          "year": 2021,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "3e3ff7ea-6540-48ac-b435-3511e2305dfb",
+          "title": "Warm Up",
+          "year": 2025,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "fa5e644a-9c54-4e50-b89d-611c077ca5ed",
+          "title": "Warm Up Remixes",
+          "year": 2026,
+          "secondary_types": [
+            "Remix"
+          ],
+          "on_vinyl": false
+        }
+      ]
+    },
+    "63aa26c3-d59b-4da4-84ac-716b54f1ef4d": {
+      "name": "Tame Impala",
+      "albums": [
+        {
+          "id": "0cfdeff7-4aa7-4df4-918d-88c9421cc512",
+          "title": "Innerspeaker",
+          "year": 2010,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "b0864c80-2726-4761-bf66-a97610162a2c",
+          "title": "Lonerism",
+          "year": 2012,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "4ae13fe5-4bfc-490b-8f7c-c59f00ac9a68",
+          "title": "Live Versions",
+          "year": 2014,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "08aa7a6c-3e43-4459-87b2-e47faf3a088a",
+          "title": "Currents",
+          "year": 2015,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "c6fc678e-e987-45c5-811c-e2bd09c8b902",
+          "title": "The Slow Rush",
+          "year": 2020,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "16ea5368-3f3a-4c8a-a9e1-ad0518e2e6e1",
+          "title": "InnerSpeaker (Live from Wave House)",
+          "year": 2022,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "3ee3e2bb-2584-4f74-ba06-cdecc370a1ba",
+          "title": "Deadbeat",
+          "year": 2025,
+          "secondary_types": [],
+          "on_vinyl": true
+        }
+      ]
+    },
+    "272989c8-5535-492d-a25c-9f58803e027f": {
+      "name": "SZA",
+      "albums": [
+        {
+          "id": "20539270-070a-42e0-808e-31abbf8bd3dc",
+          "title": "SZA",
+          "year": 2016,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "8f892c1b-0709-4cf4-9711-493892a9eb9b",
+          "title": "Ctrl",
+          "year": 2017,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "af8fbfa2-f24b-4099-a4af-62f101ba1806",
+          "title": "Dear Evan Hansen: Original Motion Picture Soundtrack",
+          "year": 2021,
+          "secondary_types": [
+            "Soundtrack"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "1646286a-d0ad-4288-bfab-34b0fb7b22c1",
+          "title": "SOS",
+          "year": 2022,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "7e282a65-aa53-48d4-b0a7-d322dcbf51b4",
+          "title": "Apple Music Live: SZA",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        }
+      ]
+    },
+    "f58384a4-2ad2-4f24-89c5-c7b74ae1cce7": {
+      "name": "King Gizzard & the Lizard Wizard",
+      "albums": [
+        {
+          "id": "c30b3cc8-cb68-471b-aa94-51c8c23a3c22",
+          "title": "12 Bar Bruise",
+          "year": 2012,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "9bb21ff4-4734-4648-9aab-8e5046494a54",
+          "title": "Eyes Like the Sky",
+          "year": 2013,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "dedee050-41d7-4193-b0e6-d3aa1334bfbb",
+          "title": "Float Along – Fill Your Lungs",
+          "year": 2013,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "648979c4-744f-498c-a9de-6a9624274a9d",
+          "title": "I’m in Your Mind Fuzz",
+          "year": 2014,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "76556eeb-8773-4007-a64d-dda968cae229",
+          "title": "Float Along – Fill Your Lungs / Oddments",
+          "year": 2014,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "25c22bd9-12b2-4e67-a92d-d03d96379791",
+          "title": "Oddments",
+          "year": 2014,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "6bbcaa5f-37b6-4838-ae54-eabec4446c64",
+          "title": "Head On / Pill",
+          "year": 2014,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "47f7aaaf-82ed-40f2-8f98-321b56f6d80d",
+          "title": "Paper Mâché Dream Balloon",
+          "year": 2015,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "ea6f0d77-1526-4071-8fab-d06b09c9184a",
+          "title": "Quarters!",
+          "year": 2015,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "7c365e51-de7b-4c72-80dd-4e0536258c6e",
+          "title": "Nonagon Infinity",
+          "year": 2016,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "077ec90c-5c38-4d11-ba85-2edecad8d26b",
+          "title": "Murder of the Universe",
+          "year": 2017,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "df1f3af0-6004-44d3-9a32-12913fdc357c",
+          "title": "Polygondwanaland",
+          "year": 2017,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "e21e9e38-9cbe-49aa-b008-2944a4e89275",
+          "title": "Sketches of Brunswick East",
+          "year": 2017,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "ad6e81ac-2298-4e1d-849f-226953c9a30a",
+          "title": "Flying Microtonal Banana",
+          "year": 2017,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "c6fc4f99-6c1f-46aa-8faf-2c22154d26c4",
+          "title": "Gumboot Soup",
+          "year": 2017,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "8ef7f453-bf44-4bcc-bdb8-ac86eadf90fe",
+          "title": "Infest the Rats’ Nest",
+          "year": 2019,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "9290127a-0f47-48c2-a2f6-c68e18644d96",
+          "title": "Fishing for Fishies",
+          "year": 2019,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "4c8b20d3-87c3-4eb2-9aa7-d6fe55de784e",
+          "title": "Chunky Shrapnel",
+          "year": 2020,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "435e4639-718e-40b1-a09d-4810439e7452",
+          "title": "Demos, Vol. 1: Music to Kill Bad People To",
+          "year": 2020,
+          "secondary_types": [
+            "Demo"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "a3c34d4b-9dea-4450-af13-e84700dc1163",
+          "title": "Live in Adelaide ’19",
+          "year": 2020,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "fc8e8486-c648-4c4e-9ff2-bd951280f374",
+          "title": "Demos, Vol. 2: Music to Eat Bananas To",
+          "year": 2020,
+          "secondary_types": [
+            "Demo"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "053bece1-673d-4419-9e63-6c643ec8ad81",
+          "title": "Live in Asheville ’19",
+          "year": 2020,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "e36b1186-6516-47f5-8401-8dac46bf1d7b",
+          "title": "Live in Paris ’19",
+          "year": 2020,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "344fe590-748a-40f9-9b7a-78b288cac74e",
+          "title": "Live in Brussels ’19",
+          "year": 2020,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "d1f3d03f-a5ec-4a67-8cec-67adea3e2310",
+          "title": "Demos, Vol. 1 + Vol. 2",
+          "year": 2020,
+          "secondary_types": [
+            "Compilation",
+            "Demo"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "652192d9-3479-44f9-88b8-94707902982b",
+          "title": "Live in San Francisco ’16",
+          "year": 2020,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "e1052f17-e920-4582-a6f3-145bc5f91af1",
+          "title": "Live in London ’19",
+          "year": 2020,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "8755fac8-9e89-45f5-acdf-286440c431c8",
+          "title": "K.G.",
+          "year": 2020,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "4b895036-dd6b-4457-aee9-07c34085ee02",
+          "title": "Teenage Gizzard",
+          "year": 2020,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "0f6c98f6-360a-40b3-a9c2-50400d45aeaf",
+          "title": "Live in Melbourne ’21",
+          "year": 2021,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "0d818618-f507-4a76-a245-7b9c86738b68",
+          "title": "Butterfly 3000",
+          "year": 2021,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "a32240e9-1175-4413-b4c3-62edd595e3ce",
+          "title": "Live in Sydney ’21",
+          "year": 2021,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "a6439dfb-b427-4250-88c2-a0cbbc07f10d",
+          "title": "Live in Milwaukee ’19",
+          "year": 2021,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "7a8ef5e9-9297-4cd0-9920-b21af2cf40d3",
+          "title": "Live at Levitation",
+          "year": 2021,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "5db47b4e-5d86-4917-a3ca-75ff6d5c226e",
+          "title": "Live at Levitation ’16",
+          "year": 2021,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "cce52fc7-408a-43bf-9c86-f77e358877dd",
+          "title": "L.W.",
+          "year": 2021,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "922244fa-7bf4-49e3-b605-9771d2e17ef7",
+          "title": "Live at Levitation ’14",
+          "year": 2021,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "22277ae5-d8b0-4ce3-be0e-d1d7d6108ce1",
+          "title": "Butterfly 3001",
+          "year": 2022,
+          "secondary_types": [
+            "Remix"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "7fcf88ab-9f63-478f-ac66-97886aa8d003",
+          "title": "Demos, Vol. 4: Music to Die To",
+          "year": 2022,
+          "secondary_types": [
+            "Demo"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "83f2ee3f-f4cf-4b36-8b55-249dc42d96f0",
+          "title": "Made in Timeland",
+          "year": 2022,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "46b8a415-405e-44ed-ba65-0aeed626355c",
+          "title": "Changes",
+          "year": 2022,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "13c20751-6910-4233-8e81-a4b772b517c0",
+          "title": "Omnium Gatherum",
+          "year": 2022,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "79578bd3-061f-4bbe-a330-0a78da219920",
+          "title": "Live in Brisbane ’21",
+          "year": 2022,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "2e818730-4906-4d0e-9ac7-ee11841e76d5",
+          "title": "K.G.L.W.",
+          "year": 2022,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "5e2fb12b-ab85-4fe7-be3c-48687f104502",
+          "title": "Laminated Denim",
+          "year": 2022,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "b596d87f-6e1d-4c88-89ac-5521b3e45f1f",
+          "title": "Demos, Vol. 3: Music to Eat Pond Scum To",
+          "year": 2022,
+          "secondary_types": [
+            "Demo"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "4820358b-1d83-4ef6-b2d3-8dd95affa846",
+          "title": "Live at Bonnaroo",
+          "year": 2022,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "edfec753-9966-428a-ae37-bcf6c812019b",
+          "title": "Demos, Vol. 3 + Vol. 4",
+          "year": 2022,
+          "secondary_types": [
+            "Compilation",
+            "Demo"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "42e0586b-7ef2-4254-a056-8db8d90df8c5",
+          "title": "Ice, Death, Planets, Lungs, Mushrooms and Lava",
+          "year": 2022,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "70cbf290-4584-4a31-a459-409fa9c8610a",
+          "title": "The Silver Cord",
+          "year": 2023,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "381a758e-82bf-403f-85ea-b4f97ed1e0b7",
+          "title": "PetroDragonic Apocalypse; or, Dawn of Eternal Night: An Annihilation of Planet Earth and the Beginning of Merciless Damnation",
+          "year": 2023,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "85fcf1b9-8482-44b0-8bb9-b5c0c12bace3",
+          "title": "Live at Red Rocks ’22",
+          "year": 2023,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "6d2a3f29-091e-42d8-9531-a4f527be5d19",
+          "title": "Live in Chicago ’23",
+          "year": 2023,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "0f856a60-ab21-46bf-843b-61db8419808b",
+          "title": "Head On/Pill",
+          "year": 2023,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "f972f0bd-8bd0-4033-917d-4dec0ac85b46",
+          "title": "Demos, Vol. 5 + Vol. 6",
+          "year": 2023,
+          "secondary_types": [
+            "Compilation",
+            "Demo"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "a6ad5729-826f-453a-b409-0d6a8fa263bc",
+          "title": "Demos, Vol. 6: Music to Burn Money To",
+          "year": 2023,
+          "secondary_types": [
+            "Demo"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "eb80eb79-db60-47c2-beee-7c284b4e648f",
+          "title": "Demos, Vol. 5: Music to Think Existentially To",
+          "year": 2023,
+          "secondary_types": [
+            "Demo"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "cb774880-aaaf-43e9-a82a-1ac151f08d34",
+          "title": "Live in Philadelphia ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "2dc473a8-c4af-4dc0-8907-c609bf953499",
+          "title": "Flight b741",
+          "year": 2024,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "2eb21b48-5b79-497e-a53f-5723aabb57bb",
+          "title": "Nonagon Infinity Live",
+          "year": 2024,
+          "secondary_types": [
+            "Compilation",
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "56f58f0d-b642-4242-a938-e7a949fff563",
+          "title": "Live in D.C. ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "75e5e4e3-d55a-4abb-843f-082288233f70",
+          "title": "Live in Nashville ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "d0eaad6e-dd9a-401d-853f-a0e7b0d0815f",
+          "title": "Live in Oregon ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "cf739a0f-74f1-4484-91fa-b7ec6b2d3415",
+          "title": "Live in Milwaukee ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "5cbdcff8-2fe8-4f79-bdee-0ef6030ac82e",
+          "title": "Live in Atlanta ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "beb8d794-a0a0-495c-9188-4d07cf2a4cf3",
+          "title": "Live in Kentucky ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "2b48d03e-029e-4389-8949-f23a6a7e84a0",
+          "title": "Live in St. Augustine ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "163ddf6c-cb41-4831-bf21-eb8e29baf294",
+          "title": "Live in St. Louis ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "bb70e147-0597-4aa0-b2a1-a0088409eab9",
+          "title": "Live in Los Angeles ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "ad7db598-0375-44aa-a3cb-3f11be7e532b",
+          "title": "Live in San Diego ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "5005b2ea-19ca-404d-9ad1-288fda9f1fc4",
+          "title": "Live in Asheville ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "024f9cdf-4f78-47e8-b1e9-9a37b41ff7e7",
+          "title": "Live in New Orleans ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "b888a2cd-3e47-4626-9912-60d2b73fa674",
+          "title": "Live in Chicago ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "581d206e-fe8b-453a-a6c1-5e1ad602865c",
+          "title": "Live in Miami ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "4a03b02d-42b1-4bb6-affe-b4a197f64183",
+          "title": "Live in Detroit ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "f9565f08-737f-4d47-a500-fd1388f589c2",
+          "title": "Live in Toronto ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "59d3511d-2052-41b2-98f8-8fb373607d66",
+          "title": "Live in Houston ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "311cd2ad-da9f-40c2-b2fc-272faa933020",
+          "title": "Live in San Francisco ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "f06e67de-ec7e-4010-ba5f-fcf26e66a883",
+          "title": "Live in Phoenix ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "1b13db33-1eb7-4f40-9d81-8d8bd0afd18b",
+          "title": "Live in Paso Robles ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "a1bde40f-1028-4158-9473-d5cfe80cc643",
+          "title": "Live in Richmond ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "79243426-85db-4af0-ba0c-ea29bb52dbf1",
+          "title": "Live in Albuquerque ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "78e7f2df-f5b0-47c9-bca8-f61ce0bbc70c",
+          "title": "Live at The Gorge ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "6fbd6270-59dd-45df-aaf4-265b96087039",
+          "title": "Live in Minneapolis ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "00cee1ac-7be8-480e-8c38-dbf810e13991",
+          "title": "Live in Vancouver ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "68cf508f-b972-44bb-b0b0-d57f8db4f47a",
+          "title": "Live in Las Vegas ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "5d8a5735-15d6-4603-ae79-07fcca6a2230",
+          "title": "Live in Maine ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "43e4d312-08b8-411b-ad37-0684eeb5ceb6",
+          "title": "Live in Austin ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "7aeda1e1-b2d2-43c3-873d-175cbc66bf3c",
+          "title": "Live in Arkansas ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "03e6b990-befd-4550-b83a-6fffa929d695",
+          "title": "Live in Stanford ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "6f56f365-c6ae-44c5-800e-cf488e41c420",
+          "title": "Live in New York City ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "fbce0cfb-7d0a-4d0c-b401-3c700f2e6c44",
+          "title": "Live in Boston ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "a35e5fb0-dad0-4d12-8ac1-1e600060195d",
+          "title": "Live in Cleveland ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "bbbe3ec4-4b6a-43ea-bebc-73400598cd60",
+          "title": "Live in Omaha ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "9ea9c288-6065-4cb4-a95f-57364366a09d",
+          "title": "Live at Red Rocks ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "7731f835-da67-4214-a401-7177ef0fcb70",
+          "title": "Live in Oklahoma City ’24",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "0b98ef48-6e66-4a3c-824b-985d76ba676b",
+          "title": "Metal Night ’25 MikeSideRecords",
+          "year": 2025,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "212b8220-016c-4ec6-91d0-aa15e6cd3bbe",
+          "title": "Live at Field of Vision ’25",
+          "year": 2025,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "2162843c-57bb-44e7-a092-78d2962c8482",
+          "title": "Live at Red Rocks ’23",
+          "year": 2025,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "b2bd04f4-1ff6-4aa7-8b95-c515f413d4fc",
+          "title": "Live in Prague ’25",
+          "year": 2025,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "3adc8b87-3654-4c68-8452-c113b17cc4d7",
+          "title": "Live in Vienna ’25",
+          "year": 2025,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "4955815d-321a-4a20-9728-55f541869a00",
+          "title": "Live in London ’25",
+          "year": 2025,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "bfae1a45-7c71-44e2-b7c2-6ab18f182b44",
+          "title": "Live in Berlin ’25",
+          "year": 2025,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "04fd8048-3d77-4b85-8fe7-39595b61ccdb",
+          "title": "Live in Copenhagen ’25",
+          "year": 2025,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "716f0986-f131-4e3c-a140-55845bbded3c",
+          "title": "Phantom Island",
+          "year": 2025,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "0900e2d3-391b-479c-bcd7-2da0eafc0133",
+          "title": "Live at Remlinger Farms ’23",
+          "year": 2025,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "cb9cee5b-f671-43e0-9e10-abfaa1dae33f",
+          "title": "Demos, Vol. 7 + Vol. 8",
+          "year": 2025,
+          "secondary_types": [
+            "Compilation",
+            "Demo"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "bffe12ff-66d0-4111-9489-40a82cbf9dbd",
+          "title": "Live in Barcelona ’25",
+          "year": 2025,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "c1bb43db-b437-4f5a-99c9-84a63729eff1",
+          "title": "Live at The Caverns ’23",
+          "year": 2025,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "e92ef748-7107-4bb2-a575-02fcb742a619",
+          "title": "Live in Bulgaria ’25",
+          "year": 2025,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "b55d1512-977d-4d6a-8762-75d2c3f7062f",
+          "title": "Ravin’ in Melbourne ’25",
+          "year": 2025,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "62a68778-f52c-410d-8e5d-284a43567239",
+          "title": "Live in Manchester ’25",
+          "year": 2025,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "2e9f1c1d-d505-4a78-b990-ddaa51eb016b",
+          "title": "Mango Sticky Rice",
+          "year": 2025,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "96548c84-67c5-4902-95b7-5efcade06837",
+          "title": "Live in New York City ’25",
+          "year": 2025,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "018ac98e-604e-445a-9a60-f54afac7bcc7",
+          "title": "Live in Gothenburg ’25",
+          "year": 2025,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "55f9605a-47e5-42ad-84d1-e2055637a071",
+          "title": "Live in Tilburg ’25",
+          "year": 2025,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "3d549a05-6dbd-4705-b9e0-1d4d5a9d955f",
+          "title": "Live in Lithuania ’25",
+          "year": 2025,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "0ffdafab-0f85-4937-8652-ad378cbf537a",
+          "title": "Live in Lisbon ’25",
+          "year": 2025,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "4d0a1bd3-471a-4801-b525-7c16b263485f",
+          "title": "Live in Athens ’25",
+          "year": 2025,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "b1488b1d-6726-4792-9eac-44220767f6f3",
+          "title": "Big Fig Wasp",
+          "year": 2026,
+          "secondary_types": [
+            "Compilation",
+            "Live"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "21429cce-b70f-4356-896a-026d7ab75167",
+          "title": "Alien Metal",
+          "year": 2026,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "6fd0702c-eb8c-43ee-8122-e47e690a5e1e",
+          "title": "Live in New York City '26",
+          "year": 2026,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "7073df76-ba39-43d2-a049-4de64eb664c9",
+          "title": "Rockin’ in Melbourne ’25",
+          "year": 2026,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "13e2cba4-adf3-4cf5-a13d-460ff2b98eed",
+          "title": "Live in Sydney ’25",
+          "year": 2026,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "c3ebdd03-5f5a-4c70-8d45-00331261e946",
+          "title": "Live in Brisbane ’25",
+          "year": 2026,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "8133543b-ab7a-4648-a5e6-43fcd949e47b",
+          "title": "Live at Field of Vision II ’26",
+          "year": 2026,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "12364938-45c0-47a9-a9b9-cfd3f4ae63b0",
+          "title": "Entropy",
+          "year": 2026,
+          "secondary_types": [],
+          "on_vinyl": false
+        }
+      ]
+    },
+    "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f": {
+      "name": "Dua Lipa",
+      "albums": [
+        {
+          "id": "93747376-b698-4610-a023-d256de075460",
+          "title": "Dua Lipa",
+          "year": 2017,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "aa366795-92d7-4d67-91fa-6741f82a4858",
+          "title": "Future Nostalgia",
+          "year": 2020,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "3352ecf5-34e8-42b3-bc87-e310dfe10e8f",
+          "title": "Club Future Nostalgia",
+          "year": 2020,
+          "secondary_types": [
+            "DJ-mix"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "c75fc74b-a0c2-4f7e-a246-b3245b5baf2f",
+          "title": "Club Future Nostalgia",
+          "year": 2020,
+          "secondary_types": [
+            "Remix"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "c358634d-b58d-4635-aca3-246cee2577f0",
+          "title": "Radical Optimism",
+          "year": 2024,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "5c678d03-9aef-46db-9ecf-831efbd6d040",
+          "title": "Dua Lipa Radical Optimism Tour",
+          "year": 2024,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "15e8b397-03f3-4e96-858d-d38b1db98ec0",
+          "title": "Live from the Royal Albert Hall",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "821973d7-d774-4cc5-b2e5-660ab3d8b2b9",
+          "title": "Live from Mexico",
+          "year": 2026,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": true
+        }
+      ]
+    },
+    "2077273e-eaa1-4f49-903c-f286ededecb9": {
+      "name": "Morgan Wallen",
+      "albums": [
+        {
+          "id": "5b5816e5-54a9-49c1-ad3a-cd6161d18436",
+          "title": "If I Know Me",
+          "year": 2018,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "c61d61b6-9850-4b59-bb73-0cde95ab7b75",
+          "title": "Dangerous: The Double Album",
+          "year": 2021,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "eab1ce83-eb3d-4e70-94ff-6fddd5405e84",
+          "title": "One Thing at a Time",
+          "year": 2023,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "ccd3238f-1db1-4349-90f3-6941a259f2c1",
+          "title": "I’m the Problem",
+          "year": 2025,
+          "secondary_types": [],
+          "on_vinyl": true
+        }
+      ]
+    },
+    "2b67658e-429f-425a-adf5-345b13112fc1": {
+      "name": "JHAYCO",
+      "albums": [
+        {
+          "id": "52407414-0347-424a-8beb-0b7312d4e875",
+          "title": "Eyez on Me",
+          "year": 2018,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "4e35c806-482f-4cb9-b700-ec0383f3085c",
+          "title": "Famouz",
+          "year": 2019,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "68e5c3f5-96bd-4e21-b88c-b49d48212b14",
+          "title": "Timelezz",
+          "year": 2021,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "acc23564-c1ff-4a74-872e-7dbb6a84fefc",
+          "title": "Le Clique: Vida Rockstar (X)",
+          "year": 2024,
+          "secondary_types": [],
+          "on_vinyl": false
+        }
+      ]
+    },
+    "e665ce26-6ce9-4c42-8f6a-7a361a0ba328": {
+      "name": "Fuerza Regida",
+      "albums": [
+        {
+          "id": "81606387-ceb8-46cd-94df-aaa5aa33fcea",
+          "title": "En vivo puros corridos",
+          "year": 2018,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "9492b1db-d9d3-4e67-8729-5e8d3001ac5e",
+          "title": "Pisteando con la Regida",
+          "year": 2019,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "f606e1cd-032e-4afe-a9d0-208b0060145c",
+          "title": "Del barrio hasta aquí",
+          "year": 2019,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "a6fcf7e1-a178-4804-afaa-5678fcb7a23f",
+          "title": "Adicto",
+          "year": 2020,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "b9b348fe-6f78-4bca-936e-7b07de8881a2",
+          "title": "Pisteando Con La Regida, Vol. 3",
+          "year": 2020,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "6bcaa2a0-0790-471e-9532-754f2f8e8e0b",
+          "title": "Pisteando con la Regida, vol. 2",
+          "year": 2020,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "891a2634-9f82-4d26-8929-96ded9a7df60",
+          "title": "Del barrio hasta aquí, vol. 2",
+          "year": 2021,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "84a5e729-b37c-468d-9a44-182fd8720b97",
+          "title": "Pa que hablen",
+          "year": 2022,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "73f3013e-f809-4f41-9de2-9d58cf612a05",
+          "title": "Sigan hablando",
+          "year": 2022,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "2f8297a5-0265-4615-bcd4-db443a442082",
+          "title": "Pa las baby's y belikeada",
+          "year": 2023,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "cea81765-176c-428f-9c43-664fe0662aa3",
+          "title": "PERO NO TE ENAMORES",
+          "year": 2024,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "fef2a38d-ea49-46e5-9886-4a668588969d",
+          "title": "111XPANTIA",
+          "year": 2025,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "84f85d3f-bc39-4a36-9c57-8ff044caede3",
+          "title": "Pisteando Con La Regida, Vol. 4",
+          "year": 2026,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        }
+      ]
+    },
+    "197b70c7-8910-4030-ad03-632d82aa40e3": {
+      "name": "Rauw Alejandro",
+      "albums": [
+        {
+          "id": "632e0b2a-94b7-4757-84e2-a021780acc33",
+          "title": "Punto de equilibrio",
+          "year": 2016,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "554cf58a-e835-4669-8617-aafc7cdb04e4",
+          "title": "Trap Cake, Vol. 1",
+          "year": 2019,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "decb6e89-e69e-4fd7-9d67-f70265ca012a",
+          "title": "Afrodisíaco",
+          "year": 2020,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "cb40d627-6786-4a43-87cc-108287e64c6c",
+          "title": "Concierto Virtual en Tiempos de COVID-19 Desde el Coliseo de Puerto Rico",
+          "year": 2020,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "89c26a1a-7c23-4dec-891f-22f5fd2c6f3f",
+          "title": "VICE VERSA",
+          "year": 2021,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "b4b95d05-60e3-4d71-82f1-c63dec3a376c",
+          "title": "SATURNO",
+          "year": 2022,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "44467c48-0bd4-4acd-98c5-0d8da57e7ad1",
+          "title": "TRAP CAKE, VOL. 2",
+          "year": 2022,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "8ef2a8db-c194-4d59-8158-271be63f4d6c",
+          "title": "PLAYA SATURNO",
+          "year": 2023,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "77cc6415-1abf-487a-a8b7-e56061cba518",
+          "title": "Cosa nuestra",
+          "year": 2024,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "786f5aec-d59c-491c-aee6-baaff09a81c8",
+          "title": "Cosa nuestra: Capítulo 0",
+          "year": 2025,
+          "secondary_types": [],
+          "on_vinyl": false
+        }
+      ]
+    },
+    "c1708d03-8a66-46eb-848e-fe0d233ffb39": {
+      "name": "A Boogie Wit da Hoodie",
+      "albums": [
+        {
+          "id": "6ceb373a-fc7c-4f73-a54c-ec96618d1ed7",
+          "title": "Artist",
+          "year": 2016,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "3de92085-2ba2-4361-9234-600fa6c4f317",
+          "title": "The Bigger Artist",
+          "year": 2017,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "24fc1380-80ec-4fca-a453-3d77cf174557",
+          "title": "Hoodie SZN",
+          "year": 2018,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "7b6eb289-77ba-4910-aad9-cbd7b3a5497f",
+          "title": "B4 #HoodieSzn",
+          "year": 2018,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "4f91e497-c633-4d42-b4d0-379eeaa9b04b",
+          "title": "Artist 2.0",
+          "year": 2020,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "c36939a3-9a16-43ed-8ed3-cb5daaf38709",
+          "title": "B4 AVA",
+          "year": 2021,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "9f23e794-265b-4406-881a-0e8a0f498020",
+          "title": "Me Vs. Myself",
+          "year": 2022,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "01f9a25c-fe2f-42e4-aace-40adb58ffc5e",
+          "title": "Me vs. Myself (Instrumental)",
+          "year": 2022,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "09f2536b-4da8-4193-b626-57b024283f1d",
+          "title": "Better Off Alone",
+          "year": 2024,
+          "secondary_types": [],
+          "on_vinyl": false
+        }
+      ]
+    },
+    "65ef3f7a-139a-4008-b888-b104bc1f52cc": {
+      "name": "elkan",
+      "albums": []
+    },
+    "78a19169-ac75-4868-b504-7e2e073118e0": {
+      "name": "Burna Boy",
+      "albums": [
+        {
+          "id": "2b72494c-29b5-4c76-9323-1b4318f11e80",
+          "title": "Best of Burn Series, Vol. 1",
+          "year": 2011,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "1b87e939-bc3f-4e8f-b7ea-31bf61374790",
+          "title": "L.I.F.E: Leaving an Impact for Eternity",
+          "year": 2013,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "5a4a65bf-c6a0-416a-92a5-78f4ecda1982",
+          "title": "On a Spaceship",
+          "year": 2015,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "2f46905c-9abd-42fb-b523-f69d445284d7",
+          "title": "Redemption",
+          "year": 2016,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "6d2fb559-0341-45f8-af53-a35e71f58741",
+          "title": "Outside",
+          "year": 2018,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "84444c7d-ef0e-433e-b649-72f71c054eb6",
+          "title": "African Giant",
+          "year": 2019,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "4f52c1f5-ccc8-4ead-9197-436feac507b0",
+          "title": "Twice as Tall",
+          "year": 2020,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "1ad23c12-6833-40b7-8e3d-aaf4eaaaceda",
+          "title": "Love, Damini",
+          "year": 2022,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "c6a2faea-f8c8-4a3c-b7e4-fb2ac0501d4a",
+          "title": "I Told Them…",
+          "year": 2023,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "d5980c48-9b3a-4aa2-957f-baaab54342fe",
+          "title": "Apple Music Live: Burna Boy",
+          "year": 2023,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "07e2eaf1-2f6f-4a3c-a563-563441335a36",
+          "title": "No Sign of Weakness",
+          "year": 2025,
+          "secondary_types": [],
+          "on_vinyl": false
+        }
+      ]
+    },
+    "100b8734-f4f0-4536-9960-47f7c59d1b4c": {
+      "name": "Gunna",
+      "albums": [
+        {
+          "id": "23e80bef-b7cb-43f2-bccf-16eb1204b3c1",
+          "title": "Hard Body",
+          "year": 2013,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "3e7c7ada-4916-44c6-9017-3712a5309b63",
+          "title": "Drip Season",
+          "year": 2016,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "e87bbe4a-7c37-43f6-bbc6-9c8f7d02dd5f",
+          "title": "Drip Season 2",
+          "year": 2017,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "5773469e-edb8-4c66-baf1-fa3bd604825e",
+          "title": "Drip or Drown",
+          "year": 2017,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "f8a9f84c-3006-48c1-ab02-3a83623496a9",
+          "title": "Drip Harder",
+          "year": 2018,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "b7ffec51-ac10-470d-a9a6-d42e4281ad1c",
+          "title": "Drip Season 3",
+          "year": 2018,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "e430361b-0783-4182-a650-133b2a2fd0f6",
+          "title": "Drip or Drown 2",
+          "year": 2019,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "2f97867d-ebff-478c-9ab4-4a33e0015318",
+          "title": "WUNNA",
+          "year": 2020,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "c26d60f6-eb90-4075-bdbd-774ea94a7e38",
+          "title": "Slime Language 2",
+          "year": 2021,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "df0c74cb-5759-41bc-be69-a5dab216ab5e",
+          "title": "DS4EVER",
+          "year": 2022,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "1e8fc06b-d501-4618-b9b1-b24101ed0eff",
+          "title": "a Gift & a Curse",
+          "year": 2023,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "b579e2e6-e554-40ad-981c-ff60e0a03fe8",
+          "title": "Gunna: A Gift & A Curse Setlist",
+          "year": 2023,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "c23cfd44-b731-4b68-bf6b-40b3def0db1c",
+          "title": "One of Wun",
+          "year": 2024,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "4f2d8e8d-e688-4267-ac88-27a5ebdb6f32",
+          "title": "The Last Wun",
+          "year": 2025,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "da95db11-afee-4073-b950-55ae95b48a35",
+          "title": "One Night Only",
+          "year": 2025,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        }
+      ]
+    },
+    "5ec1ecc6-4535-4911-a27a-e26343f4a189": {
+      "name": "Kodak Black",
+      "albums": [
+        {
+          "id": "9eba2279-d4d1-4d0d-9b45-da09aa86b251",
+          "title": "Project Baby",
+          "year": 2013,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "013842a9-da56-42e2-a3a6-79df4c78a8c0",
+          "title": "Heart of the Projects",
+          "year": 2014,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "5e104f83-bdf5-4642-9b62-ba279e99192d",
+          "title": "Institution",
+          "year": 2015,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "5d85428d-90e3-402c-a46c-b7745ba5fb88",
+          "title": "Lil B.I.G. Pac",
+          "year": 2016,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "e8fbb50c-1bc5-4f0d-b336-28046155e093",
+          "title": "Painting Pictures",
+          "year": 2017,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "8fab278b-39f0-4b8d-b0f4-9fc0cb3ca625",
+          "title": "Project Baby Two",
+          "year": 2017,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "9adba5ea-dbe8-45e0-a165-12475631f663",
+          "title": "F.E.M.A.",
+          "year": 2017,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "cb5cbfa5-e068-4b1b-9628-86a6f823bc8c",
+          "title": "Dying to Live",
+          "year": 2018,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "933c0deb-ac8c-4477-a69d-fc38171a7d98",
+          "title": "Heart Break Kodak",
+          "year": 2018,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "2920773b-90a6-4f60-994b-684f16d55733",
+          "title": "Bill Israel",
+          "year": 2020,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "028f885f-b511-4ec0-bd9d-a2eb40bd017e",
+          "title": "Haitian Boy Kodak",
+          "year": 2021,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "331bd0dd-59ad-41a6-b834-b015329563d6",
+          "title": "Before the Album",
+          "year": 2021,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "7f85eacd-7567-4400-b01a-14b05df77f22",
+          "title": "Back for Everything",
+          "year": 2022,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "5146c84f-f77e-4129-b931-09f5befb9763",
+          "title": "Kutthroat Bill, Vol. 1",
+          "year": 2022,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "64e298e9-353e-4af0-a9f0-81dcd07a2e64",
+          "title": "When I Was Dead",
+          "year": 2023,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "8adb4d3c-7967-4d85-99a5-c23634a7664d",
+          "title": "Pistolz & Pearlz",
+          "year": 2023,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "daba6a91-eabf-4429-ad73-7a2682bbc6fe",
+          "title": "Vulture Love Presents: The Last Zombies on Earth",
+          "year": 2024,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "f152fd79-c3a3-4b53-8df0-12496e5c9db0",
+          "title": "Gift for the Streets",
+          "year": 2024,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "098b7101-61ad-43fa-9d03-11ff33a00029",
+          "title": "Trill Bill",
+          "year": 2024,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "36089fe5-6014-48b9-ab60-487bb0b1b8f1",
+          "title": "Dieuson Octave",
+          "year": 2024,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "29768736-cf39-467b-a7d5-d532beaf703e",
+          "title": "Just Getting Started",
+          "year": 2025,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "888c52d2-77f1-482c-8bc1-287b49f7e8cb",
+          "title": "Kodak The Blessing",
+          "year": 2026,
+          "secondary_types": [],
+          "on_vinyl": false
+        }
+      ]
+    },
+    "a0723a3c-4135-438e-85c5-012712144ede": {
+      "name": "Don Toliver",
+      "albums": [
+        {
+          "id": "f9a79498-5bfd-4220-94c1-126cf1e2086b",
+          "title": "Donny Womack",
+          "year": 2018,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "68f01934-5662-4982-90f6-7d9c700ecb2d",
+          "title": "Heaven or Hell",
+          "year": 2020,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "680c760f-19e9-4dc4-9913-c204517e9415",
+          "title": "Yung Josh 93 & Don Toliver",
+          "year": 2020,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "3657e4d3-d268-4a69-8065-475dc1cc3853",
+          "title": "Heaven or Hell (CHOPNOTSLOP REMIX)",
+          "year": 2020,
+          "secondary_types": [
+            "Remix"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "180c2861-089c-418b-b54a-a3228386fd2c",
+          "title": "Life of a DON",
+          "year": 2021,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "54c94cb8-57cb-47ac-b074-0ae1c3090f08",
+          "title": "Love Sick",
+          "year": 2023,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "a9e7b811-5900-4398-af60-6db7ef02b536",
+          "title": "HARDSTONE PSYCHO",
+          "year": 2024,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "25b63144-8711-47ba-b989-0a5cde590abc",
+          "title": "OCTANE",
+          "year": 2026,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "bcfd3ea2-b5ee-44a5-893d-0b47793d2d9b",
+          "title": "NITROUS",
+          "year": 2026,
+          "secondary_types": [],
+          "on_vinyl": false
+        }
+      ]
+    },
+    "800760de-bdf8-43a2-8fe0-44a2401a5515": {
+      "name": "Young Thug",
+      "albums": [
+        {
+          "id": "98761f00-00a5-48e7-bebc-861e3fe089fc",
+          "title": "I Came From Nothing 2",
+          "year": 2011,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "e8ebffbf-7986-43a6-8911-e0b6cdea0e8b",
+          "title": "I Came From Nothing",
+          "year": 2011,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "e06cbd6d-d2bc-4282-898d-4f4df2e3b0ed",
+          "title": "I Came From Nothing 3",
+          "year": 2012,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "ccb3df0b-a354-40e7-aa45-97ec96bc0b85",
+          "title": "1017 Thug",
+          "year": 2013,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "2ab5b541-573f-46dc-932d-1e4a45b6c044",
+          "title": "Street Is Watching (The Mix-Tape)",
+          "year": 2014,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "4e5e8639-b925-4ba0-a795-8eeccbe2d369",
+          "title": "1017 Thug 3: The Finale",
+          "year": 2014,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "186bf901-814c-4e67-977d-6f142b3b74f0",
+          "title": "The Purple Album",
+          "year": 2014,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "dc56b4ec-cfe7-4187-bdba-d29e3bc54649",
+          "title": "Brick Sqaud",
+          "year": 2014,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "8dbff364-53f1-4915-9c6b-24ea10917a0a",
+          "title": "Black Portland",
+          "year": 2014,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "c64f1605-d412-4216-82e7-9faff9112148",
+          "title": "Young Thugga Mane La Flare",
+          "year": 2014,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "cf553df9-0063-4721-b87a-6f9e6dd85662",
+          "title": "Thuga Thuga",
+          "year": 2014,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "d325ee6d-939a-441f-b144-3e9043afab18",
+          "title": "1017 Thug 2",
+          "year": 2014,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "54cfa06c-aa0a-48db-90d2-5ecb7550e27f",
+          "title": "Ready for War",
+          "year": 2014,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "4d96d437-a75a-4015-999e-31b805310eb3",
+          "title": "Slime Season 2",
+          "year": 2015,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "a0b2fdab-0358-40d0-b093-9c0b1b373d06",
+          "title": "Young Rich Homie Thuggin",
+          "year": 2015,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "8f6a4757-c52b-4730-9059-1324abde60ca",
+          "title": "We Are the South",
+          "year": 2015,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "ad4692b9-d870-4040-9fec-11ed82dfd383",
+          "title": "Slime Season",
+          "year": 2015,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "4b100c28-53ff-4e24-b040-231fcdaa98ac",
+          "title": "RG2",
+          "year": 2015,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "b917472b-305f-4f5d-9a58-b284fa058466",
+          "title": "Trap Zuse",
+          "year": 2015,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "a2c14ca9-2adb-4324-acfa-cc451f0a3cf0",
+          "title": "Barter 6",
+          "year": 2015,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "01a2d809-5f48-48b7-9c16-0857c9646bf8",
+          "title": "I’m Up",
+          "year": 2016,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "1e668b45-ce5b-4ccf-9b8e-4d8585ae550f",
+          "title": "Slime Season 3",
+          "year": 2016,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "9d3bd99f-d0a7-4fd1-87db-2d6c03980f4b",
+          "title": "JEFFERY",
+          "year": 2016,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "e0c2cbfc-c4f0-4bf2-abf2-5313f50c8e08",
+          "title": "Tru Colors",
+          "year": 2016,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "1f56a8a3-f12d-431b-ae1a-a97c4d62b57e",
+          "title": "MigoThuggin - Part II",
+          "year": 2016,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "8387dae0-7c0b-445f-b249-78f4c7194e9d",
+          "title": "MigoThuggin",
+          "year": 2016,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "448b222c-62e9-4914-b17d-dde87c4bc674",
+          "title": "SUPER SLIMEY",
+          "year": 2017,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "aa20e736-a34d-45d3-80dd-13210d9cfa94",
+          "title": "Slime Season 4",
+          "year": 2017,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "257e2fba-928c-4c04-8d3f-be9f0208ef7e",
+          "title": "Beautiful Thugger Girls",
+          "year": 2017,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "b2580133-c2d1-4a4c-b8b6-8df5396c3706",
+          "title": "Loaded",
+          "year": 2018,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "35d5eb74-aef8-408b-be99-2309a35d3de4",
+          "title": "Slime Language",
+          "year": 2018,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "24942280-2605-4e49-a507-67136d22a0b4",
+          "title": "So Much Fun",
+          "year": 2019,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "8faa8c5a-3a2b-4a99-8718-4a4bb02eeac5",
+          "title": "Slime & B",
+          "year": 2020,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "c26d60f6-eb90-4075-bdbd-774ea94a7e38",
+          "title": "Slime Language 2",
+          "year": 2021,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "a5b65469-d34a-4901-a9e6-ed56eba43d1c",
+          "title": "Punk",
+          "year": 2021,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "d80fab51-36dd-470a-80fc-adb7b11d3cd4",
+          "title": "BUSINESS IS BUSINESS",
+          "year": 2023,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "fbd1a704-1046-47d4-9bbd-ddb38bdc577b",
+          "title": "UY SCUTI",
+          "year": 2025,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "78f17287-afac-4479-95c5-98555426bf71",
+          "title": "Slime Season Trilogy",
+          "year": 2025,
+          "secondary_types": [
+            "Compilation",
+            "Mixtape/Street"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "672c7355-4621-4cc4-a5a0-0e6e81d5b6f0",
+          "title": "Slime Language 3",
+          "year": 2026,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        }
+      ]
+    },
+    "babeb28b-5142-4af9-a3c5-9987315f1fc3": {
+      "name": "Tee Grizzley",
+      "albums": [
+        {
+          "id": "d4ab9af3-0e3d-4cf7-8f06-7a3043d01626",
+          "title": "Bloodas",
+          "year": 2017,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "59daa7a0-260f-4cbc-b27c-caa5e1c056ed",
+          "title": "My Moment",
+          "year": 2017,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "34650b1d-920f-436f-a7ec-19c06f8cde43",
+          "title": "Activated",
+          "year": 2018,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "0944a53b-4655-403d-8682-8242d3b9f5b2",
+          "title": "Still My Moment",
+          "year": 2018,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "8ede1f8f-d1e2-485a-ab21-a08129b1333b",
+          "title": "Scriptures",
+          "year": 2019,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "c2ff7be0-920d-4bc6-a36d-206c06e91c4c",
+          "title": "The Smartest",
+          "year": 2020,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "22807aa0-30d7-496d-8cdb-691c000e453a",
+          "title": "Built for Whatever",
+          "year": 2021,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "c6b8306b-2a6b-48d9-91f3-b9828f5f9f38",
+          "title": "Chapters of the Trenches",
+          "year": 2022,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "31fff4fe-7c53-428d-866d-4e24981575b3",
+          "title": "Half Tee Half Beast",
+          "year": 2022,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "2f371da6-c608-46ed-ad4b-7a17c0891c30",
+          "title": "Tee’s Coney Island",
+          "year": 2023,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "b7b5d7cc-6633-48b6-a898-f1333381f2fd",
+          "title": "Controversy",
+          "year": 2023,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "eb45458e-75a9-47e9-86ce-e0eb292d321f",
+          "title": "Post Traumatic",
+          "year": 2024,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "f0e366d0-2a76-44f0-a9f0-51f48580f63d",
+          "title": "Forever My Moment",
+          "year": 2025,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "513002b1-1113-4b53-a803-77f4410c4275",
+          "title": "Street Psalms",
+          "year": 2025,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "f2180a5d-2273-4ed6-bc07-df0a5029c047",
+          "title": "They Forgot",
+          "year": 2026,
+          "secondary_types": [],
+          "on_vinyl": false
+        }
+      ]
+    },
+    "2f3c4d70-0462-40da-bba3-0aec5772c556": {
+      "name": "Cardi B",
+      "albums": [
+        {
+          "id": "1e849968-daf8-42aa-85ad-6f703323bf7b",
+          "title": "Gangsta Bitch Music, Vol. 1",
+          "year": 2016,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "e182142e-fb2c-40e6-a662-3f91c6c304e7",
+          "title": "Underestimated: The Album",
+          "year": 2016,
+          "secondary_types": [
+            "Compilation",
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "6ad75aa2-2523-48b8-ad77-e1366bcffb91",
+          "title": "Gangsta Bitch Music, Vol. 2",
+          "year": 2017,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "45c6de75-bea5-4dd9-a912-55fb9497c3fc",
+          "title": "Invasion of Privacy",
+          "year": 2018,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "0b7306c9-16d4-434a-ad8d-890333359710",
+          "title": "AM I THE DRAMA?",
+          "year": 2025,
+          "secondary_types": [],
+          "on_vinyl": true
+        }
+      ]
+    },
+    "4b0e0fcf-87ac-4e40-bb3e-50edc88eae20": {
+      "name": "JT",
+      "albums": [
+        {
+          "id": "8e64fe03-af36-40c8-87ea-efff0e09e101",
+          "title": "City Cinderella",
+          "year": 2024,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        }
+      ]
+    },
+    "779351de-0da5-4943-928b-495a3c40e8c0": {
+      "name": "JENNIE",
+      "albums": [
+        {
+          "id": "088b3adf-bbda-488d-8b8d-f873093548a9",
+          "title": "Ruby",
+          "year": 2025,
+          "secondary_types": [],
+          "on_vinyl": false
+        }
+      ]
+    },
+    "56756959-1e78-429c-b897-e1d056cb0225": {
+      "name": "Tove Lo",
+      "albums": [
+        {
+          "id": "91d3a3b7-1814-4088-84b9-5740c1e3efd9",
+          "title": "Queen of the Clouds",
+          "year": 2014,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "3b5fece9-e8ec-4713-9fc0-56f3b03e50c1",
+          "title": "Lady Wood",
+          "year": 2016,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "81945f79-d6c5-4122-b940-a4bbb24ed66a",
+          "title": "BLUE LIPS (lady wood phase II)",
+          "year": 2017,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "8c0aa7b8-f8b5-453b-a889-568fe9cf68b5",
+          "title": "Sunshine Kitty",
+          "year": 2019,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "97d87cf8-6be0-439b-87a3-9c128bfee2cc",
+          "title": "Dirt Femme",
+          "year": 2022,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "708e060a-4916-41c9-a148-d14ac57e129d",
+          "title": "Dirt Femme (stripped)",
+          "year": 2023,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "aad8a495-d447-477f-b4eb-15bef65aa311",
+          "title": "ESTRUS",
+          "year": 2026,
+          "secondary_types": [],
+          "on_vinyl": true
+        }
+      ]
+    },
+    "134e6410-6954-45d1-bd4a-0f2d2ad5471d": {
+      "name": "Zara Larsson",
+      "albums": [
+        {
+          "id": "b984cd2e-a1b6-4efa-91bc-0137fbbede48",
+          "title": "1",
+          "year": 2014,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "9fbed96a-d7e9-46f9-8f5f-a9bc7797a04f",
+          "title": "So Good",
+          "year": 2017,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "087e883f-cdd9-4c26-8840-246d0b4565f1",
+          "title": "Poster Girl",
+          "year": 2021,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "a5904f46-814a-42b7-9fe4-1acbac9eefbe",
+          "title": "VENUS",
+          "year": 2024,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "b0a5ba2c-9ba8-49c3-93d7-46b522d4fdba",
+          "title": "Midnight Sun",
+          "year": 2025,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "a311f9b2-6768-4d43-9b36-164110216086",
+          "title": "Midnight Sun: Girls Trip",
+          "year": 2026,
+          "secondary_types": [
+            "Remix"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "66dc7551-311c-421b-8dda-2c917878f78b",
+          "title": "Apple Music Sessions",
+          "year": 2026,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        }
+      ]
+    },
+    "01b8b5bf-06cb-45da-85fb-61ada72fcd69": {
+      "name": "Camila Cabello",
+      "albums": [
+        {
+          "id": "e774d274-e3ee-434a-a5c0-4a113b3b5d8f",
+          "title": "Camila",
+          "year": 2018,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "03e3ccec-c1ee-443f-994f-8c81a35841c2",
+          "title": "Romance",
+          "year": 2019,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "b81c1d9b-75d0-4657-b599-e03f1998dd2e",
+          "title": "Cinderella: Original Motion Picture Soundtrack",
+          "year": 2021,
+          "secondary_types": [
+            "Soundtrack"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "69701f2b-aaef-41e1-9910-d23276c5cff8",
+          "title": "Familia",
+          "year": 2022,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "dcb330a0-f1cb-477d-8699-f9d773b5cb4e",
+          "title": "C,XOXO",
+          "year": 2024,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "fde475a1-04c3-4c4c-b4c0-013c2bebc4b9",
+          "title": "Apple Music Live: Camila Cabello",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        }
+      ]
+    },
+    "5e23e428-d9f5-4679-bd7c-8254d6f0a437": {
+      "name": "Fcukers",
+      "albums": [
+        {
+          "id": "2a639b6c-bdea-42d6-b2c4-195f38b9dc55",
+          "title": "Ö",
+          "year": 2026,
+          "secondary_types": [],
+          "on_vinyl": true
+        }
+      ]
+    },
+    "f7625f34-1799-42a4-a1c6-22b5377c767b": {
+      "name": "Arca",
+      "albums": [
+        {
+          "id": "27c0da9a-2c30-4902-88c0-ef2f2344fd9b",
+          "title": "Baron Foyel",
+          "year": 2011,
+          "secondary_types": [
+            "DJ-mix"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "89a2da03-b330-4991-83ad-8e49ba2bcc0b",
+          "title": "FADER/MoMA PS1 Warm Up Mix",
+          "year": 2012,
+          "secondary_types": [
+            "DJ-mix"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "a2fb2413-73d8-4cf7-b539-bef667d49231",
+          "title": "&&&&&",
+          "year": 2013,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "d20fb182-da98-47dc-91af-b55899a9eb6e",
+          "title": "Xen",
+          "year": 2014,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "5d88e587-169d-4724-a112-2b8a0cf5561f",
+          "title": "Mutant",
+          "year": 2015,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "af8df90d-621e-42b7-86f9-8b64024f1b6a",
+          "title": "Entrañas",
+          "year": 2016,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "1ef3260d-2f15-4bbf-8c2b-cf6088ba81e6",
+          "title": "Arca",
+          "year": 2017,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "ad20ce4b-6596-4335-b170-64452181fa1b",
+          "title": "KiCk i",
+          "year": 2020,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "e7c1a748-6630-4723-80fc-6946e93d9144",
+          "title": "Riquiquí;Bronze-Instances(1-100)",
+          "year": 2020,
+          "secondary_types": [
+            "Remix"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "e7733a1e-691b-4ca6-b4b5-39740b4a3689",
+          "title": "kiCK iiiii",
+          "year": 2021,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "d36553b5-d136-45ca-bda4-91e9adfd40d9",
+          "title": "KicK iii",
+          "year": 2021,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "a973f9af-25de-4597-a2fe-432fd8c54e3b",
+          "title": "kick iiii",
+          "year": 2021,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "8ccd818c-a4af-4365-a3d1-14c6f083e246",
+          "title": "KICK ii",
+          "year": 2021,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "2b6ebf50-d5f0-4d07-b468-c5ed559de372",
+          "title": "KiCk: ThE cOmPlEtE cYcLe",
+          "year": 2022,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "112f96a3-d4da-4745-ab7b-ced334a3968b",
+          "title": "Kick",
+          "year": 2022,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "d99515a5-ab44-4d4d-bd12-37044fffa34a",
+          "title": "XXXXX",
+          "year": 2026,
+          "secondary_types": [],
+          "on_vinyl": true
+        }
+      ]
+    },
+    "52494f9b-789d-4467-bcaf-9915e70cc8f6": {
+      "name": "Rina Sawayama",
+      "albums": [
+        {
+          "id": "972644cd-431d-4001-8913-0b59b975cfbc",
+          "title": "SAWAYAMA",
+          "year": 2020,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "b0563b67-ad04-4276-817a-abffd188a8d9",
+          "title": "Hold the Girl",
+          "year": 2022,
+          "secondary_types": [],
+          "on_vinyl": true
+        }
+      ]
+    },
+    "32a49e9e-2434-49ab-9194-3985d757de40": {
+      "name": "Rose Gray",
+      "albums": [
+        {
+          "id": "6df0a5ef-9bf2-4ae1-b358-387a4ba4e1b1",
+          "title": "Dancing, Drinking, Talking, Thinking",
+          "year": 2021,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "4ea0f788-5ee6-409b-9054-05b58ca97d25",
+          "title": "Louder, Please",
+          "year": 2025,
+          "secondary_types": [],
+          "on_vinyl": false
+        }
+      ]
+    },
+    "b7539c32-53e7-4908-bda3-81449c367da6": {
+      "name": "Lana Del Rey",
+      "albums": [
+        {
+          "id": "4b16a1bc-8644-48ae-9b3e-8ae36aa30cfc",
+          "title": "Born to Die",
+          "year": 2012,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "9d9b3ac3-e630-4644-92c7-fb14d4d68d86",
+          "title": "Ultraviolence",
+          "year": 2014,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "5807cfc1-387e-4dd5-bfe9-b53d312c7e82",
+          "title": "Honeymoon",
+          "year": 2015,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "4f2ec6cd-b15f-4c53-af6e-f8848811b902",
+          "title": "Lust for Life",
+          "year": 2017,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "24fd0887-9e83-42e3-b27e-e7f89ead4c03",
+          "title": "Norman Fucking Rockwell!",
+          "year": 2019,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "308ca82c-ce3c-492c-9ecb-69d26420f661",
+          "title": "Violet Bent Backwards Over the Grass",
+          "year": 2020,
+          "secondary_types": [
+            "Spokenword"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "b76289b0-605e-495e-b9f4-80437b70c94e",
+          "title": "Chemtrails Over the Country Club",
+          "year": 2021,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "34162ed6-93e7-4eeb-ab15-454836b5732e",
+          "title": "Blue Banisters",
+          "year": 2021,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "247ec1bd-06a6-4faa-af47-f64d7caa1f71",
+          "title": "Did you know that there’s a tunnel under Ocean Blvd",
+          "year": 2023,
+          "secondary_types": [],
+          "on_vinyl": true
+        }
+      ]
+    },
+    "d0c7656d-8169-4f77-9dbe-b8f24e40105d": {
+      "name": "Kali Uchis",
+      "albums": [
+        {
+          "id": "0a71e4ae-8856-4571-a7a4-ffee2122de84",
+          "title": "Drunken Babble",
+          "year": 2012,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "57561634-f7bb-4e27-aa14-16d0ff79a001",
+          "title": "Isolation",
+          "year": 2018,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "65435725-fb6c-4a72-a239-3971e2254956",
+          "title": "Sin miedo (del amor y otros demonios) ∞",
+          "year": 2020,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "a100a7f2-137c-4e93-82b2-ac4f22dce244",
+          "title": "Red Moon in Venus",
+          "year": 2023,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "ffe90330-8efd-49ec-b3dd-5edf11348eea",
+          "title": "ORQUÍDEAS",
+          "year": 2024,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "ffab75ab-f1b4-4357-a687-88ea5093f66a",
+          "title": "Sincerely,",
+          "year": 2025,
+          "secondary_types": [],
+          "on_vinyl": false
+        }
+      ]
+    },
+    "aa0a54b3-d37e-4c1d-a53f-b3b94a3dfcad": {
+      "name": "Helado Negro",
+      "albums": [
+        {
+          "id": "7ca06f42-ba94-4ca2-847a-e057763e8017",
+          "title": "Awe Owe",
+          "year": 2009,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "4a82c50f-4b0e-46b1-8b13-e10f4f2cb374",
+          "title": "Canta Lechuza",
+          "year": 2011,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "91052299-af54-4db8-af66-01ddc4e46634",
+          "title": "Invisible Life",
+          "year": 2013,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "93962884-1ff5-42f2-9d72-50c1a4d3f9e8",
+          "title": "Double Youth",
+          "year": 2014,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "54932b97-aec5-4a06-8d28-ac0cfc277b1f",
+          "title": "Private Energy",
+          "year": 2016,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "b1068e12-b51f-484a-a13f-671bb95e756b",
+          "title": "Island Universe Story: Selected Works",
+          "year": 2016,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "3c094040-348b-4077-b475-e49b40fb074d",
+          "title": "Island Universe Story Four",
+          "year": 2018,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "8f15d44a-5ee7-442e-ab53-e99b6d45adb3",
+          "title": "This Is How You Smile",
+          "year": 2019,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "1c16e634-5e81-439b-8b64-a8535938d8d4",
+          "title": "Far In",
+          "year": 2021,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "0787cfb2-91a2-483b-aa9b-0d6750f78010",
+          "title": "Phasor",
+          "year": 2024,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "4ce180b3-a099-46ea-8968-f379f22bfb7a",
+          "title": "Paper Sky",
+          "year": 2027,
+          "secondary_types": [],
+          "on_vinyl": false
+        }
+      ]
+    },
+    "0b966a38-5ad9-43c1-b86b-c07079523165": {
+      "name": "Omar Apollo",
+      "albums": [
+        {
+          "id": "47f21c47-28bb-451a-98e6-05dbebed46b9",
+          "title": "Apolonio",
+          "year": 2020,
+          "secondary_types": [
+            "Mixtape/Street"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "4e9d2da7-6a0a-4433-af20-296c35d0fda5",
+          "title": "Ivory",
+          "year": 2022,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "6762716f-0457-4b26-a0ed-ec679304b1ff",
+          "title": "God Said No",
+          "year": 2024,
+          "secondary_types": [],
+          "on_vinyl": false
+        }
+      ]
+    },
+    "f0ed72a3-ae8f-4cf7-b51d-2696a2330230": {
+      "name": "Keith Richards",
+      "albums": [
+        {
+          "id": "5da03e1b-1d7f-323d-b3a0-329547a6c88a",
+          "title": "Talk Is Cheap",
+          "year": 1988,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "5883d517-ae7c-31ee-a465-68e6ff866c46",
+          "title": "Main Offender",
+          "year": 1992,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "b82bfd22-b0d2-46c8-a549-2031d3a8a4a6",
+          "title": "Vintage Vinos",
+          "year": 2010,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "2634b7cc-ae87-4354-9817-04ec66dd3d0f",
+          "title": "Crosseyed Heart",
+          "year": 2015,
+          "secondary_types": [],
+          "on_vinyl": false
+        }
+      ]
+    },
+    "42de2d5d-1170-4600-966c-c7864b126ecc": {
+      "name": "Jesse Johnson",
+      "albums": [
+        {
+          "id": "64972635-c0b1-3063-a48f-be896394b80c",
+          "title": "Jesse Johnson's Revue",
+          "year": 1984,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "c2c29a64-c5af-325d-88de-ae090e903cd3",
+          "title": "Shockadelica",
+          "year": 1986,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "a70e7a94-89c7-3cb2-a5c5-47f0b4a6a6f6",
+          "title": "Every Shade of Love",
+          "year": 1988,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "54db41af-e211-37ae-add4-9e67244021b3",
+          "title": "Bare My Naked Soul",
+          "year": 1996,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "d323b3f9-ab96-3ff6-9a7b-a25da1c208ff",
+          "title": "Ultimate Collection",
+          "year": 2000,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "22cfc613-6d6d-48da-b87e-d20d1d97f9d7",
+          "title": "Verbal Penetration",
+          "year": 2009,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "2c1908a1-b1e5-4ed3-a8e5-121549e4329e",
+          "title": "Blues in My Sunshine",
+          "year": 2010,
+          "secondary_types": [],
+          "on_vinyl": false
+        }
+      ]
+    },
+    "6d6d607e-679a-4cdc-a7a0-35e2abe06619": {
+      "name": "DāM‐FunK",
+      "albums": [
+        {
+          "id": "dfd65ee1-a291-3c8b-9f73-d1b0c5484136",
+          "title": "Rhythm Trax, Volume IV",
+          "year": 2008,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "f562f0ca-f109-47a8-a154-95b72e20f81b",
+          "title": "Toeachizown",
+          "year": 2009,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "553df692-b417-4a2d-9dd8-3b501a91bf9b",
+          "title": "Chart‐Toppers",
+          "year": 2009,
+          "secondary_types": [
+            "Compilation",
+            "DJ-mix"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "4a4864e6-71af-4853-9b0d-13283b9fdc5e",
+          "title": "Adolescent Funk",
+          "year": 2010,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "9a338dc3-446a-4442-976d-69c8dadd93b4",
+          "title": "Higher",
+          "year": 2013,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "f460abc3-8021-494c-8730-c45e7c216d0d",
+          "title": "Invite the Light",
+          "year": 2015,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "5cd9cf2c-fa9a-4fdc-9479-746738070c81",
+          "title": "DJ-Kicks: DâM‐FunK",
+          "year": 2016,
+          "secondary_types": [
+            "Compilation",
+            "DJ-mix"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "81af87bc-fa25-4951-a57a-d6f98a0639e7",
+          "title": "Private Life III",
+          "year": 2020,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "d5795f02-49df-4aee-9bcb-6257af59cf88",
+          "title": "Above the Fray",
+          "year": 2021,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "750cf949-50db-4f03-bea3-cbd00429e344",
+          "title": "DāM-FunK Presents the Music of Grand Theft Auto Online (Original Score)",
+          "year": 2023,
+          "secondary_types": [
+            "Soundtrack"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "467d67e5-f068-43ee-b071-a88cc29150ad",
+          "title": "Magic Hour",
+          "year": 2024,
+          "secondary_types": [],
+          "on_vinyl": false
+        }
+      ]
+    },
+    "5ab6ca23-9e17-43f2-ad92-869d28bdbf11": {
+      "name": "Stanley Clarke",
+      "albums": [
+        {
+          "id": "e80dc272-d0d3-49c0-8242-b66eb0930624",
+          "title": "Complete Live At Montreux",
+          "year": 1972,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "f438c0c8-ae74-3908-8bd9-79ffc5d2db41",
+          "title": "Children of Forever",
+          "year": 1973,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "3fac2968-b51a-46b7-93dc-8055eb67c963",
+          "title": "Under Fire",
+          "year": 1973,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "5f690526-c5ef-3066-a341-7b392e6efc0a",
+          "title": "Stanley Clarke",
+          "year": 1974,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "042b174c-c8bc-3159-9e8c-f6d8fef5fceb",
+          "title": "Journey to Love",
+          "year": 1975,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "54abe394-dfae-3f4b-9975-65e17b7c2b6f",
+          "title": "School Days",
+          "year": 1976,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "ce270fff-fbb1-3f07-97af-bea52fbbfc97",
+          "title": "Modern Man",
+          "year": 1978,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "a5adc3f6-5821-3854-a52c-bacbc6ab487e",
+          "title": "I Wanna Play for You",
+          "year": 1979,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "b43f9d3e-a212-4150-8f45-65bfb76594bf",
+          "title": "Rocks, Pebbles and Sand",
+          "year": 1980,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "5798ace6-bcad-3bac-8671-9e0bbad3ffa6",
+          "title": "The Clarke / Duke Project",
+          "year": 1981,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "b033875e-6f56-3d74-bb44-3945a4166acc",
+          "title": "Let Me Know You",
+          "year": 1982,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "82cb2b37-429f-3977-a3f7-32ac46556345",
+          "title": "Echoes of an Era",
+          "year": 1982,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "87c46ab8-213e-4df6-b793-eb1327e88f16",
+          "title": "The Griffith Park Collection",
+          "year": 1982,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "c2a00d49-d5c0-4dd8-9a17-964515cdf644",
+          "title": "The Clarke / Duke Project II",
+          "year": 1983,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "72d2cd30-9eed-4408-82c6-6d776b34251e",
+          "title": "The Griffith Park Collection 2: In Concert",
+          "year": 1983,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "db2ccb33-c621-3b2d-895a-89612cc95f2f",
+          "title": "Time Exposure",
+          "year": 1984,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "853baf03-7c44-3e96-8186-856f038102a6",
+          "title": "Find Out!",
+          "year": 1985,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "1c92b8a1-9476-3434-b5d5-025ae83e21b5",
+          "title": "Hideaway",
+          "year": 1986,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "08c5393d-fe60-3880-baf8-aaaa5e43555e",
+          "title": "Shieldstone",
+          "year": 1987,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "d8b64b07-eb43-3a20-8c53-22637bd99f1f",
+          "title": "If This Bass Could Only Talk",
+          "year": 1988,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "b3675387-b179-3a74-b048-35e7190a8bb5",
+          "title": "The Collection",
+          "year": 1990,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "6ad513eb-2a3d-30fc-b3ab-8f14ed9bcac8",
+          "title": "3",
+          "year": 1990,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "5f18eebc-3fc6-3027-90a3-4c0efee7b23b",
+          "title": "Stanley Clarke Live 1976-1977",
+          "year": 1991,
+          "secondary_types": [
+            "Compilation",
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "c52a0fe9-9de5-3ce6-9939-599d1c4f6cb6",
+          "title": "Passenger 57",
+          "year": 1992,
+          "secondary_types": [
+            "Soundtrack"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "007261f2-cb49-3939-8139-4facd8e7d8f0",
+          "title": "East River Drive",
+          "year": 1993,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "25a642ff-ae6f-42b0-890d-dc3e91fc697b",
+          "title": "Live in Montreux",
+          "year": 1993,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "97072eae-81cf-3a55-bd02-4efe9c7dea92",
+          "title": "Live at the Greek",
+          "year": 1994,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "044dfaed-2551-3ee8-ae58-567499a37b63",
+          "title": "The Rite of Strings",
+          "year": 1995,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "cb05d3bf-e20d-3202-84d3-2a731793ddfb",
+          "title": "At the Movies",
+          "year": 1995,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "7370ffc4-c42e-3281-b34d-42e89f4d9558",
+          "title": "The Bass-ic Collection",
+          "year": 1997,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "764a8c3a-ee7b-44ec-a7f6-e8cd3a4e73bb",
+          "title": "Bleeding Hearts",
+          "year": 1997,
+          "secondary_types": [
+            "Soundtrack"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "2c59e7f6-3ed8-39c7-8333-8397daebed6c",
+          "title": "This Is Jazz 41",
+          "year": 1998,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "ed99d656-e61a-34e6-b121-63621625bcb9",
+          "title": "Best: Hot Fun",
+          "year": 1999,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "2f80b579-d50e-3ecd-a3f2-08fe77feebb6",
+          "title": "McCoy Tyner with Stanley Clarke and Al Foster",
+          "year": 2000,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "dbd9d4c0-c601-3d31-8394-bfd36338b426",
+          "title": "Standards",
+          "year": 2001,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "ceeaef5b-00df-48be-9259-9d5f6d7c2c44",
+          "title": "Jazz Straight Up",
+          "year": 2001,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "e6443a56-1d49-3384-8d7e-c1d4f80165de",
+          "title": "1, 2, to the Bass",
+          "year": 2003,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "6c29ba9e-583e-4c78-a460-d9353e990fc6",
+          "title": "A Very Special Concert",
+          "year": 2003,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "795f362e-161b-4482-a2ba-8ab1275feb23",
+          "title": "Jazz Standards",
+          "year": 2004,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "780e6bc6-5586-4b64-8e04-20e536322cb5",
+          "title": "Live At Cartagena",
+          "year": 2005,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "8b4f60a5-065b-4eaf-b95f-f81d71a60181",
+          "title": "The Manhattan Project",
+          "year": 2005,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "91e113e5-662c-4548-a7ed-1a6f1ab4458a",
+          "title": "Live at Montreux 1994",
+          "year": 2005,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "31609e65-5b7c-36b6-9e56-99512783b1a2",
+          "title": "Bass Days",
+          "year": 2006,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "8f3edd7f-f4c6-3b14-9be0-ddf2fe244cda",
+          "title": "The Toys Of Men",
+          "year": 2007,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "1f59eab6-ac5e-4ba7-9a0b-7de3901bd03a",
+          "title": "Original Album Classics",
+          "year": 2008,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "095f9aa7-ae05-4337-b995-2181d06f8255",
+          "title": "The Stanley Clarke Band featuring Hiromi with Ruslan & Ronald Bruner, Jr.",
+          "year": 2010,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "0d4f1857-9048-40f1-83be-9a487ae38061",
+          "title": "Rocks, Pebbles And Sand / Let Me Know You",
+          "year": 2010,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "a5a24050-da13-47af-8266-a2031ff4b718",
+          "title": "The Clarke/Duke Project - Volumes I, II & III",
+          "year": 2010,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "d3b57119-1244-4b3e-b445-8e3b73811363",
+          "title": "Forever",
+          "year": 2010,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "b251453f-d6ae-4e53-8960-46edc196d308",
+          "title": "Modern Man / I Wanna Play for You",
+          "year": 2010,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "b82c9346-726d-4afa-a936-21ea49b41b8e",
+          "title": "The Complete 1970s Epic Albums Collection",
+          "year": 2012,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "12b20d63-b1e6-4798-9e45-4503b17f75de",
+          "title": "Echoes of an Era 2: The Concert",
+          "year": 2013,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "64b75e65-030b-4d0f-85da-a09e729f366b",
+          "title": "The Essential Stanley Clarke",
+          "year": 2015,
+          "secondary_types": [
+            "Compilation"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "6fe82816-59f0-4f56-82f5-21daf8883e7d",
+          "title": "D-Stringz",
+          "year": 2015,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "08883950-2b9c-47f4-9dff-e61e0eeca1fe",
+          "title": "Barbershop the Next Cut",
+          "year": 2016,
+          "secondary_types": [
+            "Soundtrack"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "a027db45-3c62-48ce-90de-d3346a9e6ece",
+          "title": "Halston: Original Motion Picture Soundtrack",
+          "year": 2019,
+          "secondary_types": [
+            "Soundtrack"
+          ],
+          "on_vinyl": false
+        }
+      ]
+    },
+    "fdbffd97-c991-433c-9137-cafee3ded97a": {
+      "name": "Yussef Dayes",
+      "albums": [
+        {
+          "id": "c39de90c-8da6-4b13-8374-c08791194b2a",
+          "title": "What Kinda Music",
+          "year": 2020,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "77dfcfc2-44b7-4265-9334-ddd6efc0d47f",
+          "title": "Black Classical Music",
+          "year": 2023,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "9dee00da-eb3f-4534-9886-379d257e9ff0",
+          "title": "Live From Malibu",
+          "year": 2024,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "79260173-a327-41a1-beef-03b1c4dbfbe9",
+          "title": "Live From the Greenhouse",
+          "year": 2025,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "4c133e5f-fffb-4211-9c1b-90d0de07ef74",
+          "title": "Live From Mt. Fuji",
+          "year": 2026,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": false
+        }
+      ]
+    },
+    "6e8f82ea-9e6d-4fdd-9b32-32feef13186b": {
+      "name": "Robert Glasper",
+      "albums": [
+        {
+          "id": "93d2bde5-a810-4ae0-bd89-7d2bd4fabc1c",
+          "title": "Profile",
+          "year": 2001,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "7d899751-8bab-4f11-acc4-172b539e904b",
+          "title": "Brotherhood",
+          "year": 2002,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "288bb6c5-17ca-3322-9713-0d0865660fc0",
+          "title": "Canvas",
+          "year": 2005,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "4c76ccd5-778e-37f0-b19a-b766735e23e7",
+          "title": "In My Element",
+          "year": 2007,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "de7f5823-a2d1-490b-9f38-6cb9468aa6f4",
+          "title": "Double Booked",
+          "year": 2009,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "7f9777e8-20a8-4662-a642-c2d0e6820b2c",
+          "title": "Covered",
+          "year": 2015,
+          "secondary_types": [
+            "Live"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "2d8cb92b-4fbc-4e6b-9aec-8eb2ffbb2559",
+          "title": "Everything’s Beautiful",
+          "year": 2016,
+          "secondary_types": [
+            "Remix"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "af3b387e-4dc4-49d1-aee8-f8c467958f10",
+          "title": "Fuck Yo Feelings",
+          "year": 2019,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "68bba7da-7292-4d99-836e-6e757bb4d0a3",
+          "title": "The Photograph (Original Motion Picture Soundtrack)",
+          "year": 2020,
+          "secondary_types": [
+            "Soundtrack"
+          ],
+          "on_vinyl": true
+        },
+        {
+          "id": "5ef94f77-5920-4c02-8580-a4205f932bf8",
+          "title": "Run the World| Season 1 (Music from the STARZ Original Series)",
+          "year": 2021,
+          "secondary_types": [
+            "Soundtrack"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "63051304-797a-4620-a047-9d7144bf44fa",
+          "title": "Black Radio III",
+          "year": 2022,
+          "secondary_types": [],
+          "on_vinyl": true
+        },
+        {
+          "id": "fa51e5a7-b974-46e6-a569-9693628f69fc",
+          "title": "Run The World: Season 2 (Music from the STARZ Original Series)",
+          "year": 2023,
+          "secondary_types": [
+            "Soundtrack"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "f281c4d0-9fe1-4785-840c-57d59af8f24b",
+          "title": "The Winning Time Sessions: Season One (HBO Original Series Soundtrack)",
+          "year": 2023,
+          "secondary_types": [
+            "Soundtrack"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "650adad5-e08c-40c2-b3a0-fcc1fc05443f",
+          "title": "In December",
+          "year": 2023,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "d7a4a80f-1a92-4f26-99b9-b4b06da00851",
+          "title": "The Winning Time Sessions: Season 2 (Soundtrack from the HBO Original Series)",
+          "year": 2023,
+          "secondary_types": [
+            "Soundtrack"
+          ],
+          "on_vinyl": false
+        },
+        {
+          "id": "cd82362f-5d5f-4633-8fc5-a0a948bd0c0b",
+          "title": "Let Go",
+          "year": 2024,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "d8db7e2b-d274-47c3-afcb-cc2ea592601a",
+          "title": "Code Derivation",
+          "year": 2024,
+          "secondary_types": [],
+          "on_vinyl": false
+        },
+        {
+          "id": "c3a16a2e-08f8-49cf-954b-7098b00dbdc2",
+          "title": "Keys to the City Volume One",
+          "year": 2024,
+          "secondary_types": [],
+          "on_vinyl": false
+        }
+      ]
+    }
+  },
+  "names": {
+    "cypress hill": "51508c1f-8d07-4a00-9cf1-26c570fe7b78",
+    "imagine dragons": "012151a8-0f9a-44c9-997f-ebd68b5389f9",
+    "pink floyd": "83d91898-7763-47d7-b03b-b92132375c47",
+    "sade": "67930b3e-e00b-469f-8c74-fd69f20522ec",
+    "justice": "860b2707-6153-4e3a-aa57-74d2b42c55b5",
+    "michael mcdonald": "cacbe57b-02d0-4d21-be86-c8a3a5ea6e1e",
+    "yung lean": "757ed661-fbad-4e45-b1cd-a6b09f06f54a",
+    "future": "48262e82-db9f-4a92-b650-dfef979b73ec",
+    "metro boomin": "59db3d82-86ea-451f-881f-dffc8ec387c9",
+    "playboi carti": "2baf3276-ed6a-4349-8d2e-f4601e7b2167",
+    "travis scott": "e4a51f17-a57b-47b1-b37b-f552d0f8e9e6",
+    "ca7riel & paco amoroso": "ce106ca8-401d-4860-ace3-dbc3a204bb86",
+    "pinkpantheress": "7441014f-f8f5-494f-81db-ff166fbc078d",
+    "fred again..": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+    "etienne de crecy": "f174152d-da33-46bd-8cb4-c8d24b834bf7",
+    "tame impala": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
+    "sza": "272989c8-5535-492d-a25c-9f58803e027f",
+    "king gizzard & the lizard wizard": "f58384a4-2ad2-4f24-89c5-c7b74ae1cce7",
+    "dua lipa": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
+    "morgan wallen": "2077273e-eaa1-4f49-903c-f286ededecb9",
+    "jhayco": "2b67658e-429f-425a-adf5-345b13112fc1",
+    "fuerza regida": "e665ce26-6ce9-4c42-8f6a-7a361a0ba328",
+    "rauw alejandro": "197b70c7-8910-4030-ad03-632d82aa40e3",
+    "a boogie wit da hoodie": "c1708d03-8a66-46eb-848e-fe0d233ffb39",
+    "elkan": "65ef3f7a-139a-4008-b888-b104bc1f52cc",
+    "burna boy": "78a19169-ac75-4868-b504-7e2e073118e0",
+    "gunna": "100b8734-f4f0-4536-9960-47f7c59d1b4c",
+    "kodak black": "5ec1ecc6-4535-4911-a27a-e26343f4a189",
+    "don toliver": "a0723a3c-4135-438e-85c5-012712144ede",
+    "young thug": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+    "tee grizzley": "babeb28b-5142-4af9-a3c5-9987315f1fc3",
+    "cardi b": "2f3c4d70-0462-40da-bba3-0aec5772c556",
+    "jt": "4b0e0fcf-87ac-4e40-bb3e-50edc88eae20",
+    "jennie": "779351de-0da5-4943-928b-495a3c40e8c0",
+    "tove lo": "56756959-1e78-429c-b897-e1d056cb0225",
+    "zara larsson": "134e6410-6954-45d1-bd4a-0f2d2ad5471d",
+    "camila cabello": "01b8b5bf-06cb-45da-85fb-61ada72fcd69",
+    "fcukers": "5e23e428-d9f5-4679-bd7c-8254d6f0a437",
+    "arca": "f7625f34-1799-42a4-a1c6-22b5377c767b",
+    "rina sawayama": "52494f9b-789d-4467-bcaf-9915e70cc8f6",
+    "rose gray": "32a49e9e-2434-49ab-9194-3985d757de40",
+    "lana del rey": "b7539c32-53e7-4908-bda3-81449c367da6",
+    "kali uchis": "d0c7656d-8169-4f77-9dbe-b8f24e40105d",
+    "helado negro": "aa0a54b3-d37e-4c1d-a53f-b3b94a3dfcad",
+    "omar apollo": "0b966a38-5ad9-43c1-b86b-c07079523165",
+    "keith richards": "f0ed72a3-ae8f-4cf7-b51d-2696a2330230",
+    "jesse johnson": "42de2d5d-1170-4600-966c-c7864b126ecc",
+    "stanley clarke": "5ab6ca23-9e17-43f2-ad92-869d28bdbf11",
+    "yussef dayes": "fdbffd97-c991-433c-9137-cafee3ded97a",
+    "robert glasper": "6e8f82ea-9e6d-4fdd-9b32-32feef13186b",
+    "dam-funk": "6d6d607e-679a-4cdc-a7a0-35e2abe06619"
+  }
+}

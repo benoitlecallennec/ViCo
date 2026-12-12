@@ -1,0 +1,13 @@
+{
+  "name": "vico",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-collection.mjs",
+    "musicbrainz": "node scripts/musicbrainz.mjs",
+    "serve": "node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "yaml": "^2.9.1"
+  }
+}
